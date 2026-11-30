@@ -2,33 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-11-29",
-      "rotulo": "Dom",
-      "dia": "29/11",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Goulash bovino",
-          "guarnicao": "Farofa rica",
-          "salada": "Acelga",
-          "sobremesa": "Maçã gala",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Lentilha com tomate e mandioquinha",
-          "guarnicao": "Farofa rica",
-          "salada": "Acelga",
-          "sobremesa": "Maçã gala",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": null
-    },
-    {
       "data": "2026-11-30",
       "rotulo": "Seg",
       "dia": "30/11",
@@ -39,7 +12,7 @@
           "guarnicao": "Arroz à grega (cenoura, vagem, pimentão)",
           "salada": "Alface com cebola",
           "sobremesa": "Laranja",
-          "refresco": "Caju",
+          "refresco": "Caju; Campus I maracujá",
           "nota": "Contém glúten no pão e no fricassê de frango. Contém lactose no fricassê de frango. Não contém ovos."
         },
         "vegano": {
@@ -48,19 +21,19 @@
           "guarnicao": "Arroz à grega (cenoura, vagem e pimentão)",
           "salada": "Alface com cebola",
           "sobremesa": "Laranja",
-          "refresco": "Caju",
+          "refresco": "Caju; Campus I maracujá",
           "nota": "Contém glúten no pão e no fricassê de berinjela. Não contém ovos e lactose."
         }
       },
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Quibe assado",
-          "guarnicao": "Repolho ao bacon",
+          "principal": "Carne em cubos ao molho escuro",
+          "guarnicao": "Repolho refogado",
           "salada": "Beterraba ralada",
           "sobremesa": "Maçã",
           "refresco": "Caju",
-          "nota": "Contém glúten no pão e no quibe assado. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
@@ -80,28 +53,28 @@
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída à primavera (milho, ervilha e tomate)",
-          "guarnicao": "Nhoque ao molho sugo",
+          "principal": "RL1 e RL2 - Carne moída à primavera / FOP - Bife bovino",
+          "guarnicao": "RL2 - Nhoque ao molho sugo / RL1 e FOP - Macarrão ao sugo",
           "salada": "Almeirão",
           "sobremesa": "Banana nanica",
           "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão e no nhoque ao molho sugo. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão, nhoque ao molho sugo e macarrão ao sugo. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Ervilha partida com champignon (abóbora e batata)",
-          "guarnicao": "Nhoque ao molho sugo",
+          "principal": "Ervilha partida com champignon, batata, abóbora e abobrinha.",
+          "guarnicao": "RL2 - Nhoque ao molho sugo / RL1 e FOP - Macarrão ao sugo",
           "salada": "Almeirão",
           "sobremesa": "Banana nanica",
           "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão e no nhoque ao molho sugo. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão, nhoque ao molho sugo e macarrão ao sugo. Não contém ovos e lactose."
         }
       },
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Frango empanado",
-          "guarnicao": "Abobrinha refogada",
+          "principal": "Iscas de frango",
+          "guarnicao": "abobrinha ao alho frito",
           "salada": "Pepino",
           "sobremesa": "Goiabada",
           "refresco": "Abacaxi",
@@ -110,7 +83,7 @@
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Feijão branco com cenoura e chuchu ao molho sugo",
-          "guarnicao": "Abobrinha refogada",
+          "guarnicao": "Abobrinha ao alho frito",
           "salada": "Pepino",
           "sobremesa": "Goiabada",
           "refresco": "Abacaxi",
@@ -154,7 +127,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Cubos de PTS empanado",
+          "principal": "PTS com legumes",
           "guarnicao": "Purê de batata vegano",
           "salada": "Acelga",
           "sobremesa": "Banana prata",
@@ -179,7 +152,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Abobrinha agridoce com ervilha",
+          "principal": "Abobrinha agridoce com ervilha partida (abóbora e abobrinha)",
           "guarnicao": "Creme de milho vegano",
           "salada": "Pepino",
           "sobremesa": "Banana nanica",
@@ -199,7 +172,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Goulash de legumes (PTS, chuchu e cenoura)",
+          "principal": "Grão de bico a chinesa",
           "guarnicao": "Couve refogada ao alho frito",
           "salada": "Alface com cebola",
           "sobremesa": "Laranja",
@@ -224,7 +197,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Strogonoff vegano (PTS cubos)",
+          "principal": "Strogonoff de grão de bico",
           "guarnicao": "Batata palha",
           "salada": "Alface",
           "sobremesa": "Maçã",
@@ -262,7 +235,7 @@
         "padrao": {
           "acompanhamento": "Arroz e feijão",
           "principal": "Linguiça ao vinagrete",
-          "guarnicao": "Virado de acelga",
+          "guarnicao": "Virado de escarola",
           "salada": "Cenoura ralada",
           "sobremesa": "Laranja",
           "refresco": "Morango",
@@ -271,7 +244,7 @@
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Tofu salteado com vegetais (brócolis, tomate, broto de feijão e pimentão)",
-          "guarnicao": "Virado de acelga",
+          "guarnicao": "Virado de escarola",
           "salada": "Cenoura ralada",
           "sobremesa": "Laranja",
           "refresco": "Morango",
@@ -291,7 +264,7 @@
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Lentilha, tomate, mandioquinha e quiabo",
-          "guarnicao": "Chuchu com milho",
+          "guarnicao": "Chuchu refogado",
           "salada": "Couve",
           "sobremesa": "Maçã",
           "refresco": "Morango",
@@ -310,18 +283,18 @@
           "principal": "Cubos de frango com legumes (vagem, batata e cenoura)",
           "guarnicao": "Polenta cremosa",
           "salada": "Alface",
-          "sobremesa": "Banana prata",
+          "sobremesa": "Barra de cereal",
           "refresco": "Manga",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Almondega vegana ao molho sugo",
           "guarnicao": "Polenta cremosa",
           "salada": "Alface",
-          "sobremesa": "Banana prata",
+          "sobremesa": "Barra de cereal",
           "refresco": "Manga",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
         }
       },
       "jantar": null
