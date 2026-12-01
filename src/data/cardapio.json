@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-11-30",
-      "rotulo": "Seg",
-      "dia": "30/11",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Fricassê de frango",
-          "guarnicao": "Arroz à grega (cenoura, vagem, pimentão)",
-          "salada": "Alface com cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Caju; Campus I maracujá",
-          "nota": "Contém glúten no pão e no fricassê de frango. Contém lactose no fricassê de frango. Não contém ovos."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Fricassê de berinjela e mandioquinha (PTS)",
-          "guarnicao": "Arroz à grega (cenoura, vagem e pimentão)",
-          "salada": "Alface com cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Caju; Campus I maracujá",
-          "nota": "Contém glúten no pão e no fricassê de berinjela. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne em cubos ao molho escuro",
-          "guarnicao": "Repolho refogado",
-          "salada": "Beterraba ralada",
-          "sobremesa": "Maçã",
-          "refresco": "Caju",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Quibe de soja com abóbora e tomate (PTS granulada)",
-          "guarnicao": "Repolho refogado",
-          "salada": "Beterraba ralada",
-          "sobremesa": "Maçã",
-          "refresco": "Caju",
-          "nota": "Contém glúten no pão e no quibe de soja. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-01",
       "rotulo": "Ter",
       "dia": "01/12",
