@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-01",
-      "rotulo": "Ter",
-      "dia": "01/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "RL1 e RL2 - Carne moída à primavera / FOP - Bife bovino",
-          "guarnicao": "RL2 - Nhoque ao molho sugo / RL1 e FOP - Macarrão ao sugo",
-          "salada": "Almeirão",
-          "sobremesa": "Banana nanica",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão, nhoque ao molho sugo e macarrão ao sugo. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Ervilha partida com champignon, batata, abóbora e abobrinha.",
-          "guarnicao": "RL2 - Nhoque ao molho sugo / RL1 e FOP - Macarrão ao sugo",
-          "salada": "Almeirão",
-          "sobremesa": "Banana nanica",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão, nhoque ao molho sugo e macarrão ao sugo. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Iscas de frango",
-          "guarnicao": "abobrinha ao alho frito",
-          "salada": "Pepino",
-          "sobremesa": "Goiabada",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão e no frango empanado. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Feijão branco com cenoura e chuchu ao molho sugo",
-          "guarnicao": "Abobrinha ao alho frito",
-          "salada": "Pepino",
-          "sobremesa": "Goiabada",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-02",
       "rotulo": "Qua",
       "dia": "02/12",
@@ -98,27 +53,27 @@
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Frango assado",
-          "guarnicao": "Creme de milho",
+          "principal": "Strogonoff de carne",
+          "guarnicao": "Batata palha",
           "salada": "Pepino",
           "sobremesa": "Banana nanica",
           "refresco": "Uva",
-          "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
+          "nota": "Contém glúten no pão e no strogonoff de carne. Contém lactose no strogonoff de carne. Não contém ovos."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Abobrinha agridoce com ervilha partida (abóbora e abobrinha)",
-          "guarnicao": "Creme de milho vegano",
+          "principal": "Strogonoff de grão de bico",
+          "guarnicao": "Batata palha",
           "salada": "Pepino",
           "sobremesa": "Banana nanica",
           "refresco": "Uva",
-          "nota": "Contém glúten no pão e no creme de milho vegano. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão e no strogonoff de grão de bico. Não contém ovos e lactose."
         }
       },
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Cubos suínos ao vinagrete",
+          "principal": "Frango caipira",
           "guarnicao": "Couve refogada ao alho frito",
           "salada": "Alface com cebola",
           "sobremesa": "Laranja",
@@ -127,7 +82,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Grão de bico a chinesa",
+          "principal": "Soja em grão acebolada com mandioca e alho poró",
           "guarnicao": "Couve refogada ao alho frito",
           "salada": "Alface com cebola",
           "sobremesa": "Laranja",
@@ -143,17 +98,17 @@
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Strogonoff de carne",
-          "guarnicao": "Batata palha",
+          "principal": "Frango assado",
+          "guarnicao": "Creme de milho",
           "salada": "Alface",
           "sobremesa": "Maçã",
           "refresco": "Limão",
-          "nota": "Contém glúten no pão e no strogonoff de carne. Contém lactose no strogonoff de carne. Não contém ovos."
+          "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Strogonoff de grão de bico",
-          "guarnicao": "Batata palha",
+          "principal": "Abobrinha agridoce com ervilha partida",
+          "guarnicao": "Creme de milho",
           "salada": "Alface",
           "sobremesa": "Maçã",
           "refresco": "Limão",
@@ -163,7 +118,7 @@
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Frango caipira",
+          "principal": "Cubos suínos ao vinagrete",
           "guarnicao": "Abóbora cabotiã na salsa",
           "salada": "Almeirão",
           "sobremesa": "Banana nanica",
@@ -172,7 +127,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Soje em grão acebolada com mandioca e alho poró",
+          "principal": "Grão de bico a chinesa",
           "guarnicao": "Abóbora cabotiã na salsa",
           "salada": "Almeirão",
           "sobremesa": "Banana nanica",
