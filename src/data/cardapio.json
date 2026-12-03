@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-02",
-      "rotulo": "Qua",
-      "dia": "02/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Cubos de pernil acebolado",
-          "guarnicao": "Quibebe",
-          "salada": "Mix de folhas (alface, escarola e rúcula)",
-          "sobremesa": "Maçã",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "PTS ao molho escuro com chuchu e cenoura",
-          "guarnicao": "Quibebe",
-          "salada": "Mix de folhas (alface, escarola e rúcula)",
-          "sobremesa": "Maçã",
-          "refresco": "Pessêgo",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída ao molho sugo",
-          "guarnicao": "Purê de batata",
-          "salada": "Acelga",
-          "sobremesa": "Banana prata",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Contém lactose no purê de batata. Não contém ovos."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "PTS com legumes",
-          "guarnicao": "Purê de batata vegano",
-          "salada": "Acelga",
-          "sobremesa": "Banana prata",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-03",
       "rotulo": "Qui",
       "dia": "03/12",
