@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-03",
-      "rotulo": "Qui",
-      "dia": "03/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Strogonoff de carne",
-          "guarnicao": "Batata palha",
-          "salada": "Pepino",
-          "sobremesa": "Banana nanica",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão e no strogonoff de carne. Contém lactose no strogonoff de carne. Não contém ovos."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Strogonoff de grão de bico",
-          "guarnicao": "Batata palha",
-          "salada": "Pepino",
-          "sobremesa": "Banana nanica",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão e no strogonoff de grão de bico. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango caipira",
-          "guarnicao": "Couve refogada ao alho frito",
-          "salada": "Alface com cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Soja em grão acebolada com mandioca e alho poró",
-          "guarnicao": "Couve refogada ao alho frito",
-          "salada": "Alface com cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-04",
       "rotulo": "Sex",
       "dia": "04/12",
@@ -56,7 +11,7 @@
           "principal": "Frango assado",
           "guarnicao": "Creme de milho",
           "salada": "Alface",
-          "sobremesa": "Maçã",
+          "sobremesa": "Laranja - FCA e FT / Maçã - FOP",
           "refresco": "Limão",
           "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
         },
@@ -65,9 +20,9 @@
           "principal": "Abobrinha agridoce com ervilha partida",
           "guarnicao": "Creme de milho",
           "salada": "Alface",
-          "sobremesa": "Maçã",
+          "sobremesa": "Laranja - FCA e FT / Maçã - FOP",
           "refresco": "Limão",
-          "nota": "Contém glúten no pão e no strogonoff vegano. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão e no creme de milho vegano. Não contém ovos e lactose."
         }
       },
       "jantar": {
