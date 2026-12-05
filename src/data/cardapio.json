@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-04",
-      "rotulo": "Sex",
-      "dia": "04/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango assado",
-          "guarnicao": "Creme de milho",
-          "salada": "Alface",
-          "sobremesa": "Laranja - FCA e FT / Maçã - FOP",
-          "refresco": "Limão",
-          "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Abobrinha agridoce com ervilha partida",
-          "guarnicao": "Creme de milho",
-          "salada": "Alface",
-          "sobremesa": "Laranja - FCA e FT / Maçã - FOP",
-          "refresco": "Limão",
-          "nota": "Contém glúten no pão e no creme de milho vegano. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Cubos suínos ao vinagrete",
-          "guarnicao": "Abóbora cabotiã na salsa",
-          "salada": "Almeirão",
-          "sobremesa": "Banana nanica",
-          "refresco": "Limão",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Grão de bico a chinesa",
-          "guarnicao": "Abóbora cabotiã na salsa",
-          "salada": "Almeirão",
-          "sobremesa": "Banana nanica",
-          "refresco": "Limão",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-05",
       "rotulo": "Sáb",
       "dia": "05/12",
