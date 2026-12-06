@@ -2,52 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-05",
-      "rotulo": "Sáb",
-      "dia": "05/12",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Linguiça ao vinagrete",
-          "guarnicao": "Virado de escarola",
-          "salada": "Cenoura ralada",
-          "sobremesa": "Laranja",
-          "refresco": "Morango",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Tofu salteado com vegetais (brócolis, tomate, broto de feijão e pimentão)",
-          "guarnicao": "Virado de escarola",
-          "salada": "Cenoura ralada",
-          "sobremesa": "Laranja",
-          "refresco": "Morango",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Bife ao molho escuro",
-          "guarnicao": "Chuchu com milho e bacon",
-          "salada": "Couve",
-          "sobremesa": "Maçã",
-          "refresco": "Morango",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Lentilha, tomate, mandioquinha e quiabo",
-          "guarnicao": "Chuchu refogado",
-          "salada": "Couve",
-          "sobremesa": "Maçã",
-          "refresco": "Morango",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-06",
       "rotulo": "Dom",
       "dia": "06/12",
@@ -73,6 +27,231 @@
         }
       },
       "jantar": null
+    },
+    {
+      "data": "2026-12-07",
+      "rotulo": "Seg",
+      "dia": "07/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Tilápia ao Brás",
+          "guarnicao": "Cenoura na salsa",
+          "salada": "Escarola",
+          "sobremesa": "Laranja",
+          "refresco": "Pêssego",
+          "nota": "Contém glúten no pão nas iscas bovinas. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Soja em grãos com cabotia, vagem, azeitona e cebola",
+          "guarnicao": "Cenoura na salsa",
+          "salada": "Escarola",
+          "sobremesa": "Laranja",
+          "refresco": "Pêssego",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango em cubos ao molho escuro",
+          "guarnicao": "Almeirão refogado",
+          "salada": "Mix ralado bicolor (beterraba e nabo)",
+          "sobremesa": "Banana nanica",
+          "refresco": "Pêssego",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "PTS com batata doce, chuchu e tomate",
+          "guarnicao": "Almeirão refogado",
+          "salada": "Mix ralado bicolor (beterraba e nabo)",
+          "sobremesa": "Banana nanica",
+          "refresco": "Pêssego",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-08",
+      "rotulo": "Ter",
+      "dia": "08/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Iscas bovinas ao molho de mostarda",
+          "guarnicao": "Arroz verde (brócolis e espinafre)",
+          "salada": "Pepino",
+          "sobremesa": "Maça fugi",
+          "refresco": "Uva",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Gão de bico a chinesa (Moyashi, batat em cubos, pimentão, tomate em cubos)",
+          "guarnicao": "Arroz verde (brócolis e espinafre)",
+          "salada": "Pepino",
+          "sobremesa": "Maçã fuji",
+          "refresco": "Uva",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Moqueca de tilápia",
+          "guarnicao": "Batata com ervilha sauté",
+          "salada": "Repolho branco",
+          "sobremesa": "Barra de cereal",
+          "refresco": "Uva",
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Feijão fradinho com couve-flor, vagem e milho",
+          "guarnicao": "Batata com ervilha sauté",
+          "salada": "Repolho branco",
+          "sobremesa": "Barra de cereal",
+          "refresco": "Uva",
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-09",
+      "rotulo": "Qua",
+      "dia": "09/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango caipira (milho, tomate, cebola e salsa)",
+          "guarnicao": "Beringela refogada",
+          "salada": "Mix de folhas (escarola e rúcula)",
+          "sobremesa": "Doce de abóbora",
+          "refresco": "Abacaxi",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Lentilha ao vinagrete",
+          "guarnicao": "Beringela com queijo refogada",
+          "salada": "Mix de folhas (escarola e rúcula)",
+          "sobremesa": "Doce de abóbora",
+          "refresco": "Abacaxi",
+          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose na beringela com queijo refogada."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Iscas bovinas aceboladas",
+          "guarnicao": "Legumes sauté (cenoura, chuchu e vagem)",
+          "salada": "Alface, tomate e cebola",
+          "sobremesa": "Laranja",
+          "refresco": "Caju",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Moqueca de ervilha",
+          "guarnicao": "Legumes sauté (cenoura, chuchu e vagem)",
+          "salada": "Alface, tomate e cebola",
+          "sobremesa": "Laranja",
+          "refresco": "Caju",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-10",
+      "rotulo": "Qui",
+      "dia": "10/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Carne de panela ao molho champignon",
+          "guarnicao": "Repolho na salsa",
+          "salada": "Beterreba ralada",
+          "sobremesa": "Banana prata",
+          "refresco": "Cajú",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Picadinho de PTS em cubos com mandioca e espinafre",
+          "guarnicao": "Repolho na salsa",
+          "salada": "Beterraba ralada",
+          "sobremesa": "Banana prata",
+          "refresco": "Cajú",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango ao molho de mostarda",
+          "guarnicao": "Abobrinha ao alho",
+          "salada": "Cenoura ralada",
+          "sobremesa": "Maçã gala",
+          "refresco": "Abacaxi",
+          "nota": "Contém glúten no pão e no frango ao molho de mostarda. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Almôndega de soja ao sugo",
+          "guarnicao": "Abobrinha ao alho",
+          "salada": "Cenoura ralada",
+          "sobremesa": "Maçã gala",
+          "refresco": "Abacaxi",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-11",
+      "rotulo": "Sex",
+      "dia": "11/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Filé de coxa assado ao molho de laranja e alecrim",
+          "guarnicao": "Ravioli 4 queijos ao sugo com manjericão",
+          "salada": "Salada caesar (alface, croutons, queijo parmesão, mostarda, alho, limão)",
+          "sobremesa": "Uva niagra",
+          "refresco": "Laranja",
+          "nota": "Contém glúten no pão, na salada caeser e no ravioli. Não contém ovos. Contém lactose na salada caeser."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Hambúrguer de soja com cebola caramelizada",
+          "guarnicao": "Macarrão integral ao sugo com manjericão",
+          "salada": "Salada caesar (alface, croutons, queijo parmesão, mostarda, alho, limão)",
+          "sobremesa": "Uva niagra",
+          "refresco": "Laranja",
+          "nota": "Contém glúten no pão e no macarrão integral. Não contém ovos. Contém lactose na salada caeser."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Filé de coxa assado ao molho de laranja e alecrim",
+          "guarnicao": "Ravioli 4 queijos ao sugo com manjericão",
+          "salada": "Salada Cesar (alface, crutons, queijo parmesão, mostarda, alho e limão)",
+          "sobremesa": "Uva niágara",
+          "refresco": "Laranja",
+          "nota": "Contém glúten no pão, na salada cesar e no ravioli 4 queijos. Contém lactose na salada e no ravioli 4 queijos. Não contém ovos."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Hamburguer de soja com cebola caramelizada",
+          "guarnicao": "Macarrão integral ao sugo com manjericão",
+          "salada": "Salada Cesar (alface, crutons, queijo parmesão, mostarda, alho e limão)",
+          "sobremesa": "Uva niágara",
+          "refresco": "Laranja",
+          "nota": "Contém glúten no pão, no macarrão integral e na salada cesar. Contém lactose na salada cesar. Não contém ovos."
+        }
+      }
     }
   ]
 }
