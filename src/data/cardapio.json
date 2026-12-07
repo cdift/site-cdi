@@ -2,33 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-06",
-      "rotulo": "Dom",
-      "dia": "06/12",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Cubos de frango com legumes (vagem, batata e cenoura)",
-          "guarnicao": "Polenta cremosa",
-          "salada": "Alface",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Manga",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Almondega vegana ao molho sugo",
-          "guarnicao": "Polenta cremosa",
-          "salada": "Alface",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Manga",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        }
-      },
-      "jantar": null
-    },
-    {
       "data": "2026-12-07",
       "rotulo": "Seg",
       "dia": "07/12",
@@ -38,16 +11,16 @@
           "principal": "Tilápia ao Brás",
           "guarnicao": "Cenoura na salsa",
           "salada": "Escarola",
-          "sobremesa": "Laranja",
+          "sobremesa": "Laranja na FOP e FT / doce de banana na FCA",
           "refresco": "Pêssego",
-          "nota": "Contém glúten no pão nas iscas bovinas. Não contém ovos e lactose."
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Soja em grãos com cabotia, vagem, azeitona e cebola",
           "guarnicao": "Cenoura na salsa",
           "salada": "Escarola",
-          "sobremesa": "Laranja",
+          "sobremesa": "Laranja na FOP e FT / doce de banana na FCA",
           "refresco": "Pêssego",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
         }
@@ -82,7 +55,7 @@
           "acompanhamento": "Arroz e feijão",
           "principal": "Iscas bovinas ao molho de mostarda",
           "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Pepino",
+          "salada": "Escarola",
           "sobremesa": "Maça fugi",
           "refresco": "Uva",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
@@ -91,7 +64,7 @@
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Gão de bico a chinesa (Moyashi, batat em cubos, pimentão, tomate em cubos)",
           "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Pepino",
+          "salada": "Escarola",
           "sobremesa": "Maçã fuji",
           "refresco": "Uva",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
