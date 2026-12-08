@@ -10,16 +10,16 @@
           "acompanhamento": "Arroz e feijão",
           "principal": "Iscas bovinas ao molho de mostarda",
           "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Escarola",
+          "salada": "Pepino",
           "sobremesa": "Maça fugi",
           "refresco": "Uva",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Gão de bico a chinesa (Moyashi, batat em cubos, pimentão, tomate em cubos)",
+          "principal": "Gão de bico a chinesa (Moyashi, batata em cubos, pimentão, tomate em cubos)",
           "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Escarola",
+          "salada": "Pepino",
           "sobremesa": "Maçã fuji",
           "refresco": "Uva",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
@@ -146,18 +146,18 @@
           "principal": "Filé de coxa assado ao molho de laranja e alecrim",
           "guarnicao": "Ravioli 4 queijos ao sugo com manjericão",
           "salada": "Salada caesar (alface, croutons, queijo parmesão, mostarda, alho, limão)",
-          "sobremesa": "Uva niagra",
+          "sobremesa": "Uva niagara",
           "refresco": "Laranja",
-          "nota": "Contém glúten no pão, na salada caeser e no ravioli. Não contém ovos. Contém lactose na salada caeser."
+          "nota": "Contém glúten no pão, na salada cesar e no ravioli 4 queijos. Contém lactose na salada e no ravioli 4 queijos. Não contém ovos."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Hambúrguer de soja com cebola caramelizada",
           "guarnicao": "Macarrão integral ao sugo com manjericão",
           "salada": "Salada caesar (alface, croutons, queijo parmesão, mostarda, alho, limão)",
-          "sobremesa": "Uva niagra",
+          "sobremesa": "Uva niagara",
           "refresco": "Laranja",
-          "nota": "Contém glúten no pão e no macarrão integral. Não contém ovos. Contém lactose na salada caeser."
+          "nota": "Contém glúten no pão, no macarrão integral e na salada cesar. Contém lactose na salada cesar. Não contém ovos."
         }
       },
       "jantar": {
@@ -166,7 +166,7 @@
           "principal": "Filé de coxa assado ao molho de laranja e alecrim",
           "guarnicao": "Ravioli 4 queijos ao sugo com manjericão",
           "salada": "Salada Cesar (alface, crutons, queijo parmesão, mostarda, alho e limão)",
-          "sobremesa": "Uva niágara",
+          "sobremesa": "Uva niagara",
           "refresco": "Laranja",
           "nota": "Contém glúten no pão, na salada cesar e no ravioli 4 queijos. Contém lactose na salada e no ravioli 4 queijos. Não contém ovos."
         },
@@ -175,7 +175,7 @@
           "principal": "Hamburguer de soja com cebola caramelizada",
           "guarnicao": "Macarrão integral ao sugo com manjericão",
           "salada": "Salada Cesar (alface, crutons, queijo parmesão, mostarda, alho e limão)",
-          "sobremesa": "Uva niágara",
+          "sobremesa": "Uva niagara",
           "refresco": "Laranja",
           "nota": "Contém glúten no pão, no macarrão integral e na salada cesar. Contém lactose na salada cesar. Não contém ovos."
         }
