@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-07",
-      "rotulo": "Seg",
-      "dia": "07/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Tilápia ao Brás",
-          "guarnicao": "Cenoura na salsa",
-          "salada": "Escarola",
-          "sobremesa": "Laranja na FOP e FT / doce de banana na FCA",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Soja em grãos com cabotia, vagem, azeitona e cebola",
-          "guarnicao": "Cenoura na salsa",
-          "salada": "Escarola",
-          "sobremesa": "Laranja na FOP e FT / doce de banana na FCA",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango em cubos ao molho escuro",
-          "guarnicao": "Almeirão refogado",
-          "salada": "Mix ralado bicolor (beterraba e nabo)",
-          "sobremesa": "Banana nanica",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "PTS com batata doce, chuchu e tomate",
-          "guarnicao": "Almeirão refogado",
-          "salada": "Mix ralado bicolor (beterraba e nabo)",
-          "sobremesa": "Banana nanica",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-08",
       "rotulo": "Ter",
       "dia": "08/12",
