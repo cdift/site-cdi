@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-08",
-      "rotulo": "Ter",
-      "dia": "08/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Iscas bovinas ao molho de mostarda",
-          "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Pepino",
-          "sobremesa": "Maça fugi",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Gão de bico a chinesa (Moyashi, batata em cubos, pimentão, tomate em cubos)",
-          "guarnicao": "Arroz verde (brócolis e espinafre)",
-          "salada": "Pepino",
-          "sobremesa": "Maçã fuji",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Moqueca de tilápia",
-          "guarnicao": "Batata com ervilha sauté",
-          "salada": "Repolho branco",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Feijão fradinho com couve-flor, vagem e milho",
-          "guarnicao": "Batata com ervilha sauté",
-          "salada": "Repolho branco",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Uva",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-09",
       "rotulo": "Qua",
       "dia": "09/12",
