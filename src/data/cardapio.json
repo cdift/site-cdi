@@ -9,7 +9,7 @@
         "padrao": {
           "acompanhamento": "Arroz e feijão",
           "principal": "Frango caipira (milho, tomate, cebola e salsa)",
-          "guarnicao": "Beringela refogada",
+          "guarnicao": "Beringela refogada com queijo",
           "salada": "Mix de folhas (escarola e rúcula)",
           "sobremesa": "Doce de abóbora",
           "refresco": "Abacaxi",
@@ -18,7 +18,7 @@
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Lentilha ao vinagrete",
-          "guarnicao": "Beringela com queijo refogada",
+          "guarnicao": "Beringela refogada",
           "salada": "Mix de folhas (escarola e rúcula)",
           "sobremesa": "Doce de abóbora",
           "refresco": "Abacaxi",
