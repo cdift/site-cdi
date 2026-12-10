@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-09",
-      "rotulo": "Qua",
-      "dia": "09/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango caipira (milho, tomate, cebola e salsa)",
-          "guarnicao": "Beringela refogada com queijo",
-          "salada": "Mix de folhas (escarola e rúcula)",
-          "sobremesa": "Doce de abóbora",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Lentilha ao vinagrete",
-          "guarnicao": "Beringela refogada",
-          "salada": "Mix de folhas (escarola e rúcula)",
-          "sobremesa": "Doce de abóbora",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose na beringela com queijo refogada."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Iscas bovinas aceboladas",
-          "guarnicao": "Legumes sauté (cenoura, chuchu e vagem)",
-          "salada": "Alface, tomate e cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Caju",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Moqueca de ervilha",
-          "guarnicao": "Legumes sauté (cenoura, chuchu e vagem)",
-          "salada": "Alface, tomate e cebola",
-          "sobremesa": "Laranja",
-          "refresco": "Caju",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-10",
       "rotulo": "Qui",
       "dia": "10/12",
