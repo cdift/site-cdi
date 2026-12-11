@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-10",
-      "rotulo": "Qui",
-      "dia": "10/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne de panela ao molho champignon",
-          "guarnicao": "Repolho na salsa",
-          "salada": "Beterreba ralada",
-          "sobremesa": "Banana prata",
-          "refresco": "Cajú",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Picadinho de PTS em cubos com mandioca e espinafre",
-          "guarnicao": "Repolho na salsa",
-          "salada": "Beterraba ralada",
-          "sobremesa": "Banana prata",
-          "refresco": "Cajú",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango ao molho de mostarda",
-          "guarnicao": "Abobrinha ao alho",
-          "salada": "Cenoura ralada",
-          "sobremesa": "Maçã gala",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão e no frango ao molho de mostarda. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Almôndega de soja ao sugo",
-          "guarnicao": "Abobrinha ao alho",
-          "salada": "Cenoura ralada",
-          "sobremesa": "Maçã gala",
-          "refresco": "Abacaxi",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-11",
       "rotulo": "Sex",
       "dia": "11/12",
