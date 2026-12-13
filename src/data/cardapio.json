@@ -2,52 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-12",
-      "rotulo": "Sáb",
-      "dia": "12/12",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Cubos bovinos com azeitona",
-          "guarnicao": "Almeirão refogado",
-          "salada": "Repolho",
-          "sobremesa": "Banana",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Ervilha partida com vagem e batata",
-          "guarnicao": "Almeirão refogado",
-          "salada": "Repolho",
-          "sobremesa": "Banana",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango assado",
-          "guarnicao": "Escarola refogada",
-          "salada": "Mix de ralados",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Tofu salteado",
-          "guarnicao": "Escarola refogada",
-          "salada": "Mix de ralados",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Pêssego",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-13",
       "rotulo": "Dom",
       "dia": "13/12",
@@ -70,6 +24,304 @@
           "sobremesa": "Doce de abóbora",
           "refresco": "Laranja",
           "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": null
+    },
+    {
+      "data": "2026-12-14",
+      "rotulo": "Seg",
+      "dia": "14/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Carne de panela com batata",
+          "guarnicao": "Cenoura refogada",
+          "salada": "Trigo em grão, milho, ervilha, azeitona e pimentão",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão e na salada. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Ervilha partida com legumes",
+          "guarnicao": "Cenoura refogada",
+          "salada": "Trigo em grão, milho, ervilha, azeitona e pimentão",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão e na salada. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango em cubos agridoce",
+          "guarnicao": "Macarrão",
+          "salada": "Abobrinha com cenoura",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão e no macarrão. Contém ovos no macarrão. Não contém lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Feijão branco com legumes",
+          "guarnicao": "Macarrão",
+          "salada": "Abobrinha com cenoura",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão e no macarrão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-15",
+      "rotulo": "Ter",
+      "dia": "15/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Sobrecoxa ensopada",
+          "guarnicao": "Polenta",
+          "salada": "Abóbora e chuchu",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Feijão preto e fradinho com legumes",
+          "guarnicao": "Polenta",
+          "salada": "Abóbora e chuchu",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "A definir",
+          "guarnicao": "Couve refogada",
+          "salada": "Batata, ervilha e azeitona",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Ervilha partida com legumes",
+          "guarnicao": "Couve refogada",
+          "salada": "Batata, ervilha e azeitona",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-16",
+      "rotulo": "Qua",
+      "dia": "16/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Coxa desossada de frango com creme de milho",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose no creme de milho."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Curry de legumes com grão de bico",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Carne de panela",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Grão de bico com legumes e creme de milho",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-17",
+      "rotulo": "Qui",
+      "dia": "17/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Carne moída",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Lentilha pomodoro",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango pizzaiolo",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Proteína de soja com purê de batata e legumes",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-18",
+      "rotulo": "Sex",
+      "dia": "18/12",
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Estrogonofe de frango",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose no estrogonofe de frango."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Estrogonofe de cogumelo",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Feijoada",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Feijoada vegetariana",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-19",
+      "rotulo": "Sáb",
+      "dia": "19/12",
+      "fds": true,
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Carne de panela",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Proteína de soja com brócolis",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      },
+      "jantar": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Coxa desossada de frango com creme de milho",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose no creme de milho."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Curry de legumes com grão de bico",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        }
+      }
+    },
+    {
+      "data": "2026-12-20",
+      "rotulo": "Dom",
+      "dia": "20/12",
+      "fds": true,
+      "almoco": {
+        "padrao": {
+          "acompanhamento": "Arroz e feijão",
+          "principal": "Frango com calabresa",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+        },
+        "vegano": {
+          "acompanhamento": "Arroz integral e feijão",
+          "principal": "Quibe de abóbora",
+          "guarnicao": "-",
+          "salada": "-",
+          "sobremesa": "A definir",
+          "refresco": "A definir",
+          "nota": "Contém glúten no pão e no quibe. Não contém ovos e lactose."
         }
       },
       "jantar": null
