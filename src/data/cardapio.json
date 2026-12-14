@@ -2,33 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-13",
-      "rotulo": "Dom",
-      "dia": "13/12",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Paleta suína ao molho escuro",
-          "guarnicao": "Virado de banana",
-          "salada": "Alface",
-          "sobremesa": "Doce de abóbora",
-          "refresco": "Laranja",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Soja em grão com cenoura e abóbora",
-          "guarnicao": "Virado de banana",
-          "salada": "Alface",
-          "sobremesa": "Doce de abóbora",
-          "refresco": "Laranja",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": null
-    },
-    {
       "data": "2026-12-14",
       "rotulo": "Seg",
       "dia": "14/12",
