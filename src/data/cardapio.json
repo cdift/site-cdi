@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-14",
-      "rotulo": "Seg",
-      "dia": "14/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne de panela com batata",
-          "guarnicao": "Cenoura refogada",
-          "salada": "Trigo em grão, milho, ervilha, azeitona e pimentão",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão e na salada. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Ervilha partida com legumes",
-          "guarnicao": "Cenoura refogada",
-          "salada": "Trigo em grão, milho, ervilha, azeitona e pimentão",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão e na salada. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango em cubos agridoce",
-          "guarnicao": "Macarrão",
-          "salada": "Abobrinha com cenoura",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão e no macarrão. Contém ovos no macarrão. Não contém lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Feijão branco com legumes",
-          "guarnicao": "Macarrão",
-          "salada": "Abobrinha com cenoura",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão e no macarrão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-15",
       "rotulo": "Ter",
       "dia": "15/12",
