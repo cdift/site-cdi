@@ -2,51 +2,6 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-15",
-      "rotulo": "Ter",
-      "dia": "15/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Sobrecoxa ensopada",
-          "guarnicao": "Polenta",
-          "salada": "Abóbora e chuchu",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Feijão preto e fradinho com legumes",
-          "guarnicao": "Polenta",
-          "salada": "Abóbora e chuchu",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "A definir",
-          "guarnicao": "Couve refogada",
-          "salada": "Batata, ervilha e azeitona",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Ervilha partida com legumes",
-          "guarnicao": "Couve refogada",
-          "salada": "Batata, ervilha e azeitona",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-16",
       "rotulo": "Qua",
       "dia": "16/12",
