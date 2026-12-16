@@ -8,41 +8,41 @@
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Coxa desossada de frango com creme de milho",
-          "guarnicao": "-",
+          "principal": "Coxa desossada de frango",
+          "guarnicao": "Creme de milho",
           "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose no creme de milho."
+          "sobremesa": "Laranja",
+          "refresco": "Maracujá",
+          "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Curry de legumes com grão de bico",
-          "guarnicao": "-",
+          "principal": "Hamburguer ao molho vermelho e Risoto com champignon",
+          "guarnicao": "Legumes refogado (vagem com batata e azeitonas)",
           "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+          "sobremesa": "Laranja",
+          "refresco": "Maracujá",
+          "nota": "Contém glúten no pão. Não contém ovos e lactose. NÃO SERÁ SERVIDO ARROZ BRANCO, ARROZ INTEGRAL E FEIJÃO. O PRATO BASE SERÁ RISOTO COM CHAMPIGNON."
         }
       },
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
           "principal": "Carne de panela",
-          "guarnicao": "-",
+          "guarnicao": "Batata refogada",
           "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+          "sobremesa": "Barra de cereal",
+          "refresco": "Maracujá",
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Grão de bico com legumes e creme de milho",
-          "guarnicao": "-",
+          "principal": "Hamburguer assado com arroz integral",
+          "guarnicao": "Batata com vagem",
           "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
+          "sobremesa": "Barra de cereal",
+          "refresco": "Maracujá",
+          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose. NÃO SERÁ SERVIDO FEIJÃO."
         }
       }
     },
