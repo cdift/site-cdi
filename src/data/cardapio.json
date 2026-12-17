@@ -2,58 +2,13 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-16",
-      "rotulo": "Qua",
-      "dia": "16/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Coxa desossada de frango",
-          "guarnicao": "Creme de milho",
-          "salada": "-",
-          "sobremesa": "Laranja",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão e no creme de milho. Contém lactose no creme de milho. Não contém ovos."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Hamburguer ao molho vermelho e Risoto com champignon",
-          "guarnicao": "Legumes refogado (vagem com batata e azeitonas)",
-          "salada": "-",
-          "sobremesa": "Laranja",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose. NÃO SERÁ SERVIDO ARROZ BRANCO, ARROZ INTEGRAL E FEIJÃO. O PRATO BASE SERÁ RISOTO COM CHAMPIGNON."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída",
-          "guarnicao": "Batata",
-          "salada": "-",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Hamburguer assado com arroz integral",
-          "guarnicao": "Batata com vagem",
-          "salada": "-",
-          "sobremesa": "Barra de cereal",
-          "refresco": "Maracujá",
-          "nota": "Contém glúten no pão e na barra de cereal. Não contém ovos e lactose. NÃO SERÁ SERVIDO FEIJÃO."
-        }
-      }
-    },
-    {
       "data": "2026-12-17",
       "rotulo": "Qui",
       "dia": "17/12",
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída",
+          "principal": "Estrogonofe de frango",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -62,7 +17,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Lentilha pomodoro",
+          "principal": "Lombo de vegetais",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -73,7 +28,7 @@
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Frango pizzaiolo",
+          "principal": "Carne moída",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -82,7 +37,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Proteína de soja com purê de batata e legumes",
+          "principal": "Almôndega vegetariana",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
