@@ -2,58 +2,13 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-17",
-      "rotulo": "Qui",
-      "dia": "17/12",
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Estrogonofe de frango",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Lombo de vegetais",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Almôndega vegetariana",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
       "data": "2026-12-18",
       "rotulo": "Sex",
       "dia": "18/12",
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Estrogonofe de frango",
+          "principal": "Feijoada com arroz e farofa",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -62,7 +17,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Estrogonofe de cogumelo",
+          "principal": "Lentilha Pomodoro com arroz de jasmim e brócolis no vapor",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -73,7 +28,7 @@
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Feijoada",
+          "principal": "Strogonoff de Frango",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -82,7 +37,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Feijoada vegetariana",
+          "principal": "Proteína de Soja, arroz, feijão e brócolis",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
