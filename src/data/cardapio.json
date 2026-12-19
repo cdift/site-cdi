@@ -9,7 +9,7 @@
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Carne de panela",
+          "principal": "Feijoada",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -18,7 +18,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Proteína de soja com brócolis",
+          "principal": "Lentilha ao pomodoro",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -29,7 +29,7 @@
       "jantar": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Coxa desossada de frango com creme de milho",
+          "principal": "Strogonoff de carne",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -38,7 +38,7 @@
         },
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
-          "principal": "Curry de legumes com grão de bico",
+          "principal": "PTS com brócolis",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
