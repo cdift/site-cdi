@@ -2,14 +2,14 @@
   "cafe": "Pão Francês, Margarina, Geleia e Fruta. Leite, Café, Achocolatado.",
   "dias": [
     {
-      "data": "2026-12-19",
-      "rotulo": "Sáb",
-      "dia": "19/12",
+      "data": "2026-12-20",
+      "rotulo": "Dom",
+      "dia": "20/12",
       "fds": true,
       "almoco": {
         "padrao": {
           "acompanhamento": "Arroz e feijão",
-          "principal": "Feijoada",
+          "principal": "Frango cremoso com cenoura",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
@@ -19,52 +19,6 @@
         "vegano": {
           "acompanhamento": "Arroz integral e feijão",
           "principal": "Lentilha ao pomodoro",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      },
-      "jantar": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Carne moída com Batata",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos. Contém lactose no creme de milho."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "PTS com brócolis",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        }
-      }
-    },
-    {
-      "data": "2026-12-20",
-      "rotulo": "Dom",
-      "dia": "20/12",
-      "fds": true,
-      "almoco": {
-        "padrao": {
-          "acompanhamento": "Arroz e feijão",
-          "principal": "Frango com calabresa",
-          "guarnicao": "-",
-          "salada": "-",
-          "sobremesa": "A definir",
-          "refresco": "A definir",
-          "nota": "Contém glúten no pão. Não contém ovos e lactose."
-        },
-        "vegano": {
-          "acompanhamento": "Arroz integral e feijão",
-          "principal": "Quibe de abóbora",
           "guarnicao": "-",
           "salada": "-",
           "sobremesa": "A definir",
