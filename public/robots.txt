@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://site-cdi-five.vercel.app/sitemap.xml
