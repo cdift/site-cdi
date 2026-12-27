@@ -44,7 +44,7 @@ export default function Professores() {
               value={busca}
               onChange={(e) => setBusca(e.target.value)}
               placeholder="Nome ou tema de pesquisa"
-              className="min-w-0 flex-1 bg-transparent text-corpo outline-none placeholder:text-muted"
+              className="h-full min-w-0 flex-1 bg-transparent text-corpo outline-none placeholder:text-muted"
             />
             <kbd className="hidden rounded border border-line px-1.5 font-mono text-rotulo text-muted sm:block">
               /

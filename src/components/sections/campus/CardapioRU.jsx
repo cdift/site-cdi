@@ -66,9 +66,7 @@ export default function CardapioRU() {
           <div className="grid divide-y divide-line md:grid-cols-2 md:divide-x md:divide-y-0">
             {TIPOS.map(([k, t]) => (
               <div key={k} className="flex flex-col gap-4 p-5 sm:p-7">
-                <p className="font-mono text-rotulo uppercase tracking-[0.08em] text-muted">
-                  {t}
-                </p>
+                <p className="rotulo">{t}</p>
                 <p className="titulo text-titulo-2 leading-[1.1]">
                   {menu[k].principal}
                 </p>

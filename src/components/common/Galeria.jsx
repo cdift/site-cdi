@@ -43,7 +43,7 @@ export default function Galeria({ fotos, rotulo, limite = fotos.length }) {
                   src={src}
                   alt=""
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-[var(--dur-3)] ease-[var(--ease-saida)] group-hover:scale-[1.04]"
+                  className="foto h-full w-full rounded-[var(--raio-2)] object-cover transition-transform duration-[var(--dur-3)] ease-[var(--ease-saida)] group-hover:scale-[1.04]"
                 />
                 {resto > 0 && (
                   <span className="absolute inset-0 grid place-items-center bg-dark/60 font-mono text-titulo-3 text-white">
@@ -62,7 +62,7 @@ export default function Galeria({ fotos, rotulo, limite = fotos.length }) {
         onKeyDown={teclado}
         onClick={(e) => e.target === dialogo.current && setAtual(null)}
         aria-label={rotulo}
-        className="m-auto max-h-[92vh] w-[min(1100px,94vw)] bg-transparent p-0 backdrop:bg-dark/85"
+        className="m-auto overscroll-contain max-h-[92vh] w-[min(1100px,94vw)] bg-transparent p-0 backdrop:bg-dark/85"
       >
         {atual !== null && (
           <figure className="flex flex-col gap-3">
@@ -85,7 +85,7 @@ export default function Galeria({ fotos, rotulo, limite = fotos.length }) {
                     type="button"
                     onClick={() => passar(p)}
                     aria-label={t}
-                    className="grid size-10 place-items-center rounded-full bg-white/10 hover:bg-white/20"
+                    className="grid size-11 place-items-center rounded-full bg-white/10 hover:bg-white/20"
                   >
                     <Icon name={ic} />
                   </button>
@@ -94,7 +94,7 @@ export default function Galeria({ fotos, rotulo, limite = fotos.length }) {
                   type="button"
                   onClick={() => setAtual(null)}
                   aria-label="Fechar"
-                  className="grid size-10 place-items-center rounded-full bg-white/10 hover:bg-white/20"
+                  className="grid size-11 place-items-center rounded-full bg-white/10 hover:bg-white/20"
                 >
                   <Icon name="close" />
                 </button>
