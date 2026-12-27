@@ -55,6 +55,11 @@ export default function CardapioRU() {
         key={`${dia?.data}-${refeicao}`}
         className="animate__animated animate__fadeIn animate__faster"
       >
+        {menu && dia?.fds && (
+          <p className="px-5 pt-4 text-corpo-s text-muted sm:px-7">
+            Fim de semana: este cardápio é servido no Campus II (FCA).
+          </p>
+        )}
         {!menu ? (
           <p className="p-8 text-center text-muted">
             Não há {refeicao === 'jantar' ? 'jantar' : 'almoço'} no Campus I

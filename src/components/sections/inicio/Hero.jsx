@@ -9,13 +9,9 @@ import {
   useEventos,
   useProfessores,
 } from '../../../hooks/useDados.js';
-import { REFEICOES } from '../../../data/campus.js';
+import { bandecoAgora } from '../../../utils/bandeco.js';
 import { proximoCircular } from '../../../utils/circular.js';
-import {
-  formataEspera,
-  refeicaoAtual,
-  situacaoRefeicao,
-} from '../../../utils/tempo.js';
+import { formataEspera } from '../../../utils/tempo.js';
 
 /* Atalho com o estado de agora: cada peça leva a uma página e mostra, com os
    dados do dia, o que o aluno costuma ir ver. "tom" é a cor da peça. */
@@ -71,17 +67,18 @@ export default function Hero() {
   const { dados: eventos } = useEventos();
   const { dados: professores } = useProfessores();
 
-  const refeicao = refeicaoAtual(agora);
-  const nome = refeicao === 'jantar' ? 'Jantar' : 'Almoço';
-  const dados = REFEICOES.find((r) => r.nome === nome);
-  const sit = situacaoRefeicao(dados.horario, agora);
-  const hoje = cardapio.dias.find((d) => d.data === agora.iso)?.[refeicao];
+  const { nome, menu, situacao } = bandecoAgora(agora, cardapio);
   const linhaBandeco = {
-    servindo: `${nome} até ${sit.fecha}`,
-    antes: `${nome} abre às ${sit.abre}`,
+    servindo: `${nome} até ${situacao.fecha}`,
+    antes: `${nome} abre às ${situacao.abre}`,
     encerrado: 'Encerrado por hoje',
     fechado: 'Fechado no fim de semana',
-  }[sit.estado];
+    semcardapio: 'Sem cardápio hoje',
+  }[situacao.estado];
+  const detalheBandeco =
+    situacao.estado === 'fechado'
+      ? 'Aberto só no Campus II (FCA)'
+      : (menu?.padrao.principal ?? 'Ainda não publicado');
 
   const p = proximoCircular(agora, viagens);
   const linhaCircular = p.viagem
@@ -146,7 +143,7 @@ export default function Hero() {
             tom="branco"
             titulo="Bandeco"
             linha={linhaBandeco}
-            detalhe={hoje ? hoje.padrao.principal : dados.valor}
+            detalhe={detalheBandeco}
           />
           <Atalho
             i={6}

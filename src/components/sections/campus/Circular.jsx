@@ -45,7 +45,7 @@ function ProximaSaida({ agora, viagens }) {
         <p className="titulo text-titulo-3 text-white">
           {p.semServico
             ? 'Não circula aos fins de semana.'
-            : `Sem mais saídas da FT hoje. Primeira amanhã às ${viagens[0]?.ft ?? '06:40'}.`}
+            : `Sem mais saídas da FT hoje. Primeira ${agora.dia === 5 ? 'na segunda' : 'amanhã'} às ${viagens[0]?.ft ?? '06:40'}.`}
         </p>
       )}
       <PassagensCircular agora={agora} viagens={viagens} escuro semSaida />

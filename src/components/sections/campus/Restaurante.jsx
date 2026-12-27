@@ -4,12 +4,15 @@ import Selo from '../../common/Selo.jsx';
 import CardapioRU from './CardapioRU.jsx';
 import { REFEICOES } from '../../../data/campus.js';
 import { LINKS } from '../../../data/links.js';
+import { useCardapio } from '../../../hooks/useDados.js';
 import { useAgora } from '../../../hooks/useAgora.js';
 import { situacaoRefeicao } from '../../../utils/tempo.js';
 
 /* Restaurante universitário: horários e preços, cardápio da semana e dicas. */
 export default function Restaurante() {
   const agora = useAgora();
+  const { dados: cardapio } = useCardapio();
+  const hoje = cardapio.dias.find((d) => d.data === agora.iso);
   return (
     <Secao
       id="ru"
@@ -19,7 +22,11 @@ export default function Restaurante() {
       <div className="flex flex-col gap-2">
         <ul className="grid gap-2 sm:grid-cols-3">
           {REFEICOES.map((r) => {
+            // Café não vem por dia: vale o horário. Almoço e jantar só contam
+            // como "servindo" se houver cardápio publicado hoje.
+            const refeicao = { Almoço: 'almoco', Jantar: 'jantar' }[r.nome];
             const aberto =
+              (!refeicao || Boolean(hoje?.[refeicao])) &&
               situacaoRefeicao(r.horario, agora).estado === 'servindo';
             return (
               <li

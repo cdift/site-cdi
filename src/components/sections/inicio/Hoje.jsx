@@ -10,15 +10,10 @@ import {
   useCircular,
   useEventos,
 } from '../../../hooks/useDados.js';
-import { REFEICOES } from '../../../data/campus.js';
 import { LINKS } from '../../../data/links.js';
+import { bandecoAgora } from '../../../utils/bandeco.js';
 import { proximoCircular } from '../../../utils/circular.js';
-import {
-  formataEspera,
-  paraMin,
-  refeicaoAtual,
-  situacaoRefeicao,
-} from '../../../utils/tempo.js';
+import { formataEspera, paraMin } from '../../../utils/tempo.js';
 
 /* Rodapé dos cards: o link com seta do Uiverse, acionado pelo hover do card. */
 function Rodape({ children }) {
@@ -39,17 +34,25 @@ function SeloRefeicao({ situacao }) {
     antes: `Abre às ${situacao.abre}`,
     encerrado: 'Encerrado por hoje',
     fechado: 'Fechado no fim de semana',
+    semcardapio: 'Cardápio não publicado',
   };
   return <Selo>{textos[situacao.estado]}</Selo>;
 }
 
 /* Tíquete do bandeco: prato do dia, picote e, embaixo, o vegano e o preço. */
 function Tiquete({ agora, cardapio }) {
-  const refeicao = refeicaoAtual(agora);
-  const nome = refeicao === 'jantar' ? 'Jantar' : 'Almoço';
-  const dados = REFEICOES.find((r) => r.nome === nome);
-  const hoje = cardapio.dias.find((d) => d.data === agora.iso);
-  const menu = hoje?.[refeicao];
+  const { nome, dados, menu, situacao } = bandecoAgora(agora, cardapio);
+  const fechado = situacao.estado === 'fechado';
+  const titulo = menu
+    ? menu.padrao.principal
+    : fechado
+      ? 'Campus I fechado'
+      : `Sem cardápio de ${nome.toLowerCase()} hoje`;
+  const texto = menu
+    ? `${menu.padrao.acompanhamento} · ${menu.padrao.guarnicao}`
+    : fechado
+      ? 'No fim de semana, quem abre é o restaurante do Campus II (FCA).'
+      : 'A Prefeitura ainda não publicou o cardápio de hoje.';
   return (
     <Link
       to="/campus#cardapio"
@@ -61,16 +64,10 @@ function Tiquete({ agora, cardapio }) {
           <span className="rotulo">
             {nome} · {dados.horario.replace(' - ', ' – ')}
           </span>
-          <SeloRefeicao situacao={situacaoRefeicao(dados.horario, agora)} />
+          <SeloRefeicao situacao={situacao} />
         </div>
-        <p className="titulo mt-2 text-titulo-2 leading-[1.1]">
-          {menu ? menu.padrao.principal : `Sem ${nome.toLowerCase()} hoje`}
-        </p>
-        <p className="text-muted">
-          {menu
-            ? `${menu.padrao.acompanhamento} · ${menu.padrao.guarnicao}`
-            : 'O restaurante do Campus I não abre neste horário.'}
-        </p>
+        <p className="titulo mt-2 text-titulo-2 leading-[1.1]">{titulo}</p>
+        <p className="text-muted">{texto}</p>
       </div>
       <div className="picote mt-auto" aria-hidden="true" />
       <div className="flex items-end justify-between gap-3 px-6 pt-6 pb-3">
@@ -134,7 +131,7 @@ function CardCircular({ agora, viagens }) {
         <p className="titulo text-titulo-3 text-white">
           {p.semServico
             ? 'Não circula aos fins de semana.'
-            : `Sem mais saídas da FT hoje. Primeira amanhã às ${viagens[0]?.ft ?? '06:40'}.`}
+            : `Sem mais saídas da FT hoje. Primeira ${agora.dia === 5 ? 'na segunda' : 'amanhã'} às ${viagens[0]?.ft ?? '06:40'}.`}
         </p>
       )}
       <PassagensCircular agora={agora} viagens={viagens} escuro semSaida />
@@ -178,7 +175,7 @@ function ProximoEvento() {
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <span className="rotulo">Próximo evento</span>
-        <Selo tipo="agora">Inscrições abertas</Selo>
+        {ev.link && <Selo tipo="agora">Inscrições abertas</Selo>}
       </div>
       <p className="titulo text-titulo-2 leading-[1.1]">{ev.nome}</p>
       <p className="font-mono text-corpo-s text-muted">
