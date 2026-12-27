@@ -25,22 +25,25 @@ export default function Galeria({ fotos, rotulo, limite = fotos.length }) {
 
   return (
     <>
-      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
+      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
         {visiveis.map((src, i) => {
           const resto = i === limite - 1 && n > limite ? n - limite : 0;
           return (
-            <li key={src}>
+            <li
+              key={src}
+              className={i === 0 ? 'col-span-2 row-span-2' : 'aspect-[4/3]'}
+            >
               <button
                 type="button"
                 onClick={() => setAtual(i)}
-                className="card card-interativo relative block aspect-[4/3] w-full overflow-hidden !bg-avatar"
+                className="group relative block h-full w-full overflow-hidden rounded-[var(--raio-2)] bg-avatar"
                 aria-label={`Abrir foto ${i + 1} de ${n}: ${rotulo}`}
               >
                 <img
                   src={src}
                   alt=""
                   loading="lazy"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover transition-transform duration-[var(--dur-3)] ease-[var(--ease-saida)] group-hover:scale-[1.04]"
                 />
                 {resto > 0 && (
                   <span className="absolute inset-0 grid place-items-center bg-dark/60 font-mono text-titulo-3 text-white">

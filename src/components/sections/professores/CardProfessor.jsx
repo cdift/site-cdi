@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import Botao from '../../common/Botao.jsx';
-import Card from '../../common/Card.jsx';
 import Icon from '../../common/Icon.jsx';
 import { useAviso } from '../../../hooks/useAviso.js';
 import { normaliza } from '../../../utils/texto.js';
@@ -39,18 +38,15 @@ export default function CardProfessor({ professor: x, busca }) {
     }
   };
   return (
-    <Card
-      as="li"
-      className="grid grid-cols-[88px_minmax(0,1fr)] gap-4 p-4 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-5"
-    >
+    <li className="grid grid-cols-[88px_minmax(0,1fr)] gap-4 border-t border-line py-5 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-6">
       <img
         src={x.foto}
         alt={`Foto de ${x.nome}`}
         loading="lazy"
-        className="aspect-[4/5] w-full rounded-xl bg-avatar object-cover object-top"
+        className="aspect-[4/5] w-full rounded-[var(--raio-1)] bg-avatar object-cover object-top"
       />
       <div className="flex min-w-0 flex-col gap-2">
-        <h2 className="font-display text-titulo-3 font-semibold">
+        <h2 className="titulo text-titulo-2 leading-[1.1]">
           <Marca texto={x.nome} termo={busca} />
         </h2>
         <p className="text-corpo-s text-muted">
@@ -60,12 +56,12 @@ export default function CardProfessor({ professor: x, busca }) {
             'Área de pesquisa não informada.'
           )}
         </p>
-        <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-2">
+        <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-0 pt-1">
           <button
             type="button"
             onClick={copiar}
             title="Copiar e-mail"
-            className="inline-flex min-w-0 items-center gap-1.5 font-mono text-legenda text-muted hover:text-fg"
+            className="inline-flex min-h-11 min-w-0 items-center gap-1.5 font-mono text-legenda text-muted hover:text-fg"
           >
             <Icon
               name={copiado ? 'check' : 'content_copy'}
@@ -78,6 +74,6 @@ export default function CardProfessor({ professor: x, busca }) {
           </Botao>
         </div>
       </div>
-    </Card>
+    </li>
   );
 }

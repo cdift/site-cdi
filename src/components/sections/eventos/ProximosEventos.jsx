@@ -1,65 +1,71 @@
 import Botao from '../../common/Botao.jsx';
-import Card from '../../common/Card.jsx';
 import Pinguim from '../../common/Pinguim.jsx';
 import Secao from '../../common/Secao.jsx';
 import { useEventos } from '../../../hooks/useDados.js';
 import { LINKS } from '../../../data/links.js';
 
-/* Card de um evento futuro: arte, nome, quando e onde, e a inscrição. */
-function CardEvento({ evento: ev, indice }) {
+/* Um evento futuro: arte à esquerda, data e local em destaque, nome grande e
+   a inscrição. Em linhas, uma embaixo da outra (e não em cards iguais), porque
+   cada evento tem o seu texto e a sua arte. */
+function LinhaEvento({ evento: ev, indice }) {
   return (
-    <Card as="li" className="flex flex-col overflow-hidden">
+    <li className="rev grid gap-6 border-t-2 border-fg py-8 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-12 lg:py-10">
       <img
         src={ev.imagem}
         alt={`Arte de ${ev.nome}`}
-        className="aspect-[16/10] w-full bg-avatar object-cover"
+        className="aspect-[16/10] w-full rounded-[var(--raio-2)] bg-avatar object-cover"
       />
-      <div className="flex flex-1 flex-col gap-3 p-5">
-        <dl className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-legenda text-muted">
-          <div className="flex gap-1">
+      <div className="flex flex-col items-start gap-4">
+        <dl className="flex flex-wrap gap-x-6 gap-y-1 font-mono text-corpo-s text-accent">
+          <div>
             <dt className="sr-only">Data</dt>
             <dd>{ev.data}</dd>
           </div>
-          <div className="flex gap-1">
+          <div>
             <dt className="sr-only">Local</dt>
             <dd>{ev.local}</dd>
           </div>
         </dl>
-        <h3 className="titulo text-titulo-3">{ev.nome}</h3>
-        <p className="flex-1 text-corpo-s text-muted">{ev.descricao}</p>
-        <Botao
-          id={`inscricao-${indice}`}
-          href={ev.link}
-          className="mt-2 self-start"
-        >
+        <h3 className="titulo text-titulo-1">{ev.nome}</h3>
+        <p className="max-w-[56ch] text-muted">{ev.descricao}</p>
+        <Botao id={`inscricao-${indice}`} href={ev.link} className="mt-2">
           Inscrever-se
         </Botao>
       </div>
-    </Card>
+    </li>
   );
 }
 
-/* Mural dos próximos eventos (vem da API quando configurada). */
+/* Próximos eventos (vêm da API quando configurada). */
 export default function ProximosEventos() {
   const { dados: proximos } = useEventos();
   return (
     <Secao id="proximos" titulo="Próximos eventos">
       {proximos.length === 0 ? (
-        <div className="estado-vazio rev py-12">
-          <Pinguim pose="dormindo" largura={210} decorativo />
-          <h3>Nenhum evento marcado por enquanto</h3>
-          <p>
-            Quando o CDI anunciar o próximo, ele aparece aqui com data, local e
-            link de inscrição. Os anúncios saem primeiro no Instagram.
-          </p>
-          <Botao variante="link" href={LINKS.instagram}>
-            Ver o Instagram do CDI
-          </Botao>
+        <div className="rev flex flex-col items-start gap-6 border-t-2 border-fg pt-8 sm:flex-row sm:items-center sm:gap-10">
+          <Pinguim
+            pose="dormindo"
+            largura={220}
+            decorativo
+            className="shrink-0"
+          />
+          <div className="flex max-w-[52ch] flex-col items-start gap-3">
+            <h3 className="titulo text-titulo-1">
+              Nenhum evento marcado por enquanto
+            </h3>
+            <p className="text-muted">
+              Quando o CDI anunciar o próximo, ele aparece aqui com data, local
+              e link de inscrição. Os anúncios saem primeiro no Instagram.
+            </p>
+            <Botao variante="link" href={LINKS.instagram}>
+              Ver o Instagram do CDI
+            </Botao>
+          </div>
         </div>
       ) : (
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul>
           {proximos.map((ev, k) => (
-            <CardEvento key={ev.id ?? k} evento={ev} indice={k} />
+            <LinhaEvento key={ev.id ?? k} evento={ev} indice={k} />
           ))}
         </ul>
       )}

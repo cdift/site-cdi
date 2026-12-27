@@ -26,11 +26,15 @@ export default function Professores() {
 
   return (
     <>
-      <CabecalhoPagina titulo="Quem dá aula e orienta na FT" texto={INTRO_PROF}>
+      <CabecalhoPagina
+        tom="papel"
+        titulo="Quem dá aula e orienta na FT"
+        texto={INTRO_PROF}
+      >
         <div className="flex flex-col gap-3">
           <label
             htmlFor="busca-professor"
-            className="campo flex h-12 items-center gap-3"
+            className="campo flex h-14 items-center gap-3"
           >
             <Icon name="search" className="text-muted" />
             <input

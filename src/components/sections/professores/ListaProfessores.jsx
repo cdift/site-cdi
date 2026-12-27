@@ -10,7 +10,7 @@ export default function ListaProfessores({ busca }) {
     normaliza(x.nome + ' ' + (x.area || '')).includes(normaliza(busca))
   );
   return (
-    <section className="gutter mx-auto max-w-page py-12 sm:py-16">
+    <section className="gutter mx-auto max-w-page py-10 sm:py-14">
       <p className="mb-6 font-mono text-legenda text-muted" aria-live="polite">
         {lista.length} {lista.length === 1 ? 'professor' : 'professores'}
         {busca && ` para “${busca}”`}
@@ -25,7 +25,7 @@ export default function ListaProfessores({ busca }) {
           </p>
         </div>
       ) : (
-        <ul className="grid gap-4 md:grid-cols-2">
+        <ul className="grid gap-x-12 md:grid-cols-2">
           {lista.map((x) => (
             <CardProfessor key={x.nome} professor={x} busca={busca} />
           ))}
