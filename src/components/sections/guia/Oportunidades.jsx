@@ -6,7 +6,11 @@ import { IMAGENS } from '../../../data/imagens.js';
 /* Intercâmbio e iniciação científica. */
 export default function Oportunidades() {
   return (
-    <Secao id="oportunidades" fundo="escuro" titulo="Intercâmbio e iniciação científica">
+    <Secao
+      id="oportunidades"
+      fundo="escuro"
+      titulo="Intercâmbio e iniciação científica"
+    >
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_220px] lg:gap-12">
         {OPORTUNIDADES.map((o) => (
           <div
@@ -15,7 +19,11 @@ export default function Oportunidades() {
           >
             <h3 className="titulo text-titulo-2 text-white">{o.titulo}</h3>
             <p className="text-on-dark/80">{o.texto}</p>
-            <Botao variante="link" href={o.link} className="self-start !text-white">
+            <Botao
+              variante="link"
+              href={o.link}
+              className="self-start !text-white"
+            >
               {o.rotulo}
             </Botao>
           </div>

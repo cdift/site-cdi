@@ -6,7 +6,11 @@ import { LINKS } from '../../../data/links.js';
 /* Capa clicável do vídeo sobre a FT no YouTube. */
 export default function VideoFT() {
   return (
-    <Secao id="video" fundo="escuro" titulo="Um passeio pela FT antes de chegar">
+    <Secao
+      id="video"
+      fundo="escuro"
+      titulo="Um passeio pela FT antes de chegar"
+    >
       <a
         href={LINKS.videoFT}
         target="_blank"

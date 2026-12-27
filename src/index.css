@@ -50,12 +50,8 @@
     border-radius: 6px;
   }
   /* Foco visível também sobre marinho (ciano) e sobre ciano (marinho). */
-  .bg-dark :focus-visible,
-  .barra-inferior :focus-visible {
+  .bg-dark :focus-visible {
     outline-color: var(--sky);
-  }
-  .bg-sky :focus-visible {
-    outline-color: var(--dark);
   }
   ::selection {
     background: var(--sky);

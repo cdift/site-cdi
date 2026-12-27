@@ -69,7 +69,9 @@ export default function CardapioRU() {
                 <p className="font-mono text-rotulo uppercase tracking-[0.08em] text-muted">
                   {t}
                 </p>
-                <p className="titulo text-titulo-2 leading-[1.1]">{menu[k].principal}</p>
+                <p className="titulo text-titulo-2 leading-[1.1]">
+                  {menu[k].principal}
+                </p>
                 <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 text-corpo-s">
                   {CAMPOS_PRATO.filter(([c]) => c !== 'principal').map(
                     ([campo, rot]) => (

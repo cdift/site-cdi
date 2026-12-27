@@ -1,54 +1,103 @@
+import { useState } from 'react';
+import Abas from '../../common/Abas.jsx';
 import Botao from '../../common/Botao.jsx';
+import Pinguim from '../../common/Pinguim.jsx';
 import Secao from '../../common/Secao.jsx';
 import Selo from '../../common/Selo.jsx';
 import { CURSOS } from '../../../data/cursos.js';
 
-/* Os três cursos, todos à vista e lado a lado nos dados: a sigla em tamanho
-   de cartaz, o texto e, à direita, período, carga, duração e vagas. Em vez de
-   abas e de uma tabela repetindo as mesmas informações, comparar é só olhar
-   para as linhas. Sem ilustração de banco de imagem. */
+/* Uma pose do Pingu para cada curso, no lugar das ilustrações de banco de
+   imagem: quem programa lê e testa (BSI), quem desenvolve usa o notebook
+   (TADS), quem trabalha com dados tem ideias (IA). */
+const POSES = { BSI: 'lendo', TADS: 'notebook', IA: 'ideia' };
+
+/* Os três cursos em abas (um de cada vez) e, embaixo, o comparativo com
+   período, carga, duração e vagas lado a lado. */
+const LINHAS = ['Período:', 'Carga horária:', 'Integralização:', 'Vagas:'];
+const valor = (curso, chave) => curso.info.find(([, k]) => k === chave)?.[2];
+
 export default function Cursos() {
+  const [sigla, setSigla] = useState(CURSOS[0].sigla);
+  const c = CURSOS.find((x) => x.sigla === sigla);
   return (
-    <Secao id="cursos" fundo="escuro" titulo="Três cursos de tecnologia na FT">
-      <ul className="border-t border-white/20">
-        {CURSOS.map((c, i) => (
-          <li
-            key={c.sigla}
-            className="rev grid gap-x-12 gap-y-6 border-b border-white/20 py-9 sm:py-12 lg:grid-cols-[minmax(0,17rem)_minmax(0,1.2fr)_minmax(0,1fr)] lg:items-start"
-            style={{ '--i': i }}
-          >
-            <p
-              className="titulo text-[clamp(3.4rem,1.6rem+5vw,6rem)] leading-[0.85] tracking-[-0.04em] text-sky"
-              aria-hidden="true"
-            >
-              {c.sigla}
-            </p>
-            <div className="flex flex-col items-start gap-4">
-              {c.selo && <Selo tipo="novo">{c.selo}</Selo>}
-              <h3 className="titulo text-titulo-2 text-white">
-                <span className="sr-only">{c.sigla}: </span>
-                {c.nome}
-              </h3>
-              <p className="max-w-[58ch] text-on-dark/80">{c.texto}</p>
-              <Botao variante="claro" href={c.link} className="mt-1">
-                {c.botao}
-              </Botao>
-            </div>
-            <dl className="grid grid-cols-2 gap-x-6 gap-y-5">
-              {c.info.map(([, chave, v]) => (
-                <div key={chave} className="flex flex-col gap-1">
-                  <dt className="rotulo !text-on-dark/65">
-                    {chave.replace(':', '')}
-                  </dt>
-                  <dd className="font-mono text-titulo-3 font-medium text-white">
-                    {v}
-                  </dd>
-                </div>
+    <Secao
+      id="cursos"
+      fundo="azul"
+      titulo="Três cursos de tecnologia na FT"
+      acao={
+        <Abas
+          id="curso"
+          rotulo="Curso"
+          valor={sigla}
+          onChange={setSigla}
+          opcoes={CURSOS.map((x) => ({ valor: x.sigla, rotulo: x.sigla }))}
+        />
+      }
+    >
+      <article
+        key={c.sigla}
+        role="tabpanel"
+        aria-labelledby={`curso-${c.sigla}`}
+        className="grid gap-2 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] animate__animated animate__fadeIn animate__faster"
+      >
+        <div className="flex flex-col items-start gap-5 rounded-[var(--raio-3)] bg-surface p-6 sm:p-10">
+          {c.selo && <Selo tipo="novo">{c.selo}</Selo>}
+          <h3 className="titulo text-titulo-1">{c.nome}</h3>
+          <p className="max-w-[60ch] text-corpo-lg text-muted">{c.texto}</p>
+          <dl className="grid w-full grid-cols-2 gap-2 sm:grid-cols-4">
+            {c.info.map(([, chave, v]) => (
+              <div
+                key={chave}
+                className="flex flex-col gap-1 rounded-[var(--raio-1)] bg-bg p-3"
+              >
+                <dt className="text-legenda text-muted">
+                  {chave.replace(':', '')}
+                </dt>
+                <dd className="font-mono text-corpo font-medium">{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <Botao href={c.link}>{c.botao}</Botao>
+        </div>
+        <div
+          aria-hidden="true"
+          className="relative flex min-h-[260px] items-end justify-center overflow-hidden rounded-[var(--raio-3)] bg-sky"
+        >
+          <div className="absolute -bottom-[30%] left-1/2 aspect-square w-[90%] -translate-x-1/2 rounded-full bg-white/45" />
+          <Pinguim
+            pose={POSES[c.sigla]}
+            animar={false}
+            decorativo
+            className="relative w-[58%] max-w-[300px]"
+          />
+        </div>
+      </article>
+
+      <div className="mt-2 overflow-x-auto rounded-[var(--raio-3)]">
+        <table className="tabela-dados min-w-[560px] !rounded-none !border-0">
+          <caption className="sr-only">Comparativo dos cursos</caption>
+          <thead>
+            <tr>
+              <th className="w-[22%]" />
+              {CURSOS.map((x) => (
+                <th key={x.sigla} scope="col">
+                  {x.sigla}
+                </th>
               ))}
-            </dl>
-          </li>
-        ))}
-      </ul>
+            </tr>
+          </thead>
+          <tbody>
+            {LINHAS.map((l) => (
+              <tr key={l}>
+                <th scope="row">{l.replace(':', '')}</th>
+                {CURSOS.map((x) => (
+                  <td key={x.sigla}>{valor(x, l)}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </Secao>
   );
 }

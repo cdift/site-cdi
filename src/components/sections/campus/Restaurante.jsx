@@ -22,7 +22,10 @@ export default function Restaurante() {
             const aberto =
               situacaoRefeicao(r.horario, agora).estado === 'servindo';
             return (
-              <li key={r.nome} className="flex flex-col gap-1 border-t-2 border-fg pt-4">
+              <li
+                key={r.nome}
+                className="flex flex-col gap-1 border-t-2 border-fg pt-4"
+              >
                 <span className="flex items-center justify-between gap-2">
                   <span className="font-display font-semibold">{r.nome}</span>
                   {aberto && <Selo tipo="agora">servindo</Selo>}

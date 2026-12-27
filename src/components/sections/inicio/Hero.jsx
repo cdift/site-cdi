@@ -2,140 +2,182 @@ import { Link } from 'react-router-dom';
 import Botao from '../../common/Botao.jsx';
 import Icon from '../../common/Icon.jsx';
 import Pinguim from '../../common/Pinguim.jsx';
-import { IMAGENS } from '../../../data/imagens.js';
+import { useAgora } from '../../../hooks/useAgora.js';
+import {
+  useCardapio,
+  useCircular,
+  useEventos,
+  useProfessores,
+} from '../../../hooks/useDados.js';
+import { REFEICOES } from '../../../data/campus.js';
+import { proximoCircular } from '../../../utils/circular.js';
+import {
+  formataEspera,
+  refeicaoAtual,
+  situacaoRefeicao,
+} from '../../../utils/tempo.js';
 
-/* Índice de atalhos na base do hero: o que mais se procura, em ordem. */
-const ATALHOS = [
-  ['01', 'Bandeco', 'Cardápio da semana', '/campus#cardapio'],
-  ['02', 'Circular', 'Horários e paradas', '/campus#circular'],
-  ['03', 'Eventos', 'Agenda do CDI', '/eventos'],
-  ['04', 'Professores', 'Áreas de pesquisa', '/professores'],
-];
+/* Atalho com o estado de agora: cada peça leva a uma página e mostra, com os
+   dados do dia, o que o aluno costuma ir ver. "tom" é a cor da peça. */
+const TONS = {
+  branco: 'bg-surface hover:bg-accent-soft',
+  marinho: 'bg-dark text-white hover:bg-dark-2',
+  azul: 'bg-accent-soft hover:bg-surface',
+  cinza: 'bg-bg-2 hover:bg-surface',
+};
 
-/* Abertura da página inicial. Fundo marinho (a cor do corpo do Pingu), título
-   grande, o Pingu apoiado na base e, embaixo, um índice numerado com os
-   caminhos mais usados. Sem chips flutuantes, balão ou selo giratório. */
-export default function Hero() {
+function Atalho({ to, titulo, linha, detalhe, tom, i }) {
   return (
-    <section className="relative overflow-hidden bg-dark text-on-dark">
-      {/* Marca d'água: a logo do CDI, grande e quase invisível. */}
-      <img
-        src={IMAGENS.logoBranco}
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-[6%] -left-[8%] w-[70%] max-w-[900px] -rotate-6 opacity-[0.05] select-none"
-      />
-
-      <Pinguim
-        pose="notebook"
-        className="rev-pop absolute top-6 right-4 w-[104px] lg:!hidden"
-        style={{ '--i': 2 }}
-        loading="eager"
-        decorativo
-      />
-
-      <div className="gutter relative mx-auto grid max-w-page items-end gap-x-10 pt-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] lg:pt-14">
-        <div className="flex flex-col items-start gap-7 pb-12 lg:pb-16">
-          <p
-            className="rev font-mono text-rotulo tracking-[0.14em] text-sky uppercase"
-            style={{ '--i': 0 }}
+    <Link
+      to={to}
+      className={`rev group flex min-h-[148px] flex-col justify-between gap-6 rounded-[var(--raio-3)] p-5 transition-colors duration-[var(--dur-2)] ${TONS[tom]}`}
+      style={{ '--i': i }}
+    >
+      <span className="flex items-start justify-between gap-3">
+        <span className="titulo text-titulo-2">{titulo}</span>
+        <span
+          className={`grid size-9 shrink-0 place-items-center rounded-full transition-transform duration-[var(--dur-2)] ease-[var(--ease-saida)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${tom === 'marinho' ? 'bg-sky text-dark' : 'bg-fg text-white'}`}
+        >
+          <Icon name="arrow_outward" className="!text-[18px]" />
+        </span>
+      </span>
+      <span className="flex flex-col gap-0.5">
+        <span
+          className={`font-mono text-corpo font-medium ${tom === 'marinho' ? 'text-sky' : 'text-fg'}`}
+        >
+          {linha}
+        </span>
+        {detalhe && (
+          <span
+            className={`text-corpo-s ${tom === 'marinho' ? 'text-on-dark/75' : 'text-muted'}`}
           >
-            CDI · FT-Unicamp · Limeira
-          </p>
-          <h1
-            className="titulo text-[clamp(2.6rem,1.2rem+5vw,5.1rem)] leading-[0.94] tracking-[-0.03em] text-white"
-            aria-label="Bandeco, circular, eventos e professores da FT. Num lugar só."
-          >
+            {detalhe}
+          </span>
+        )}
+      </span>
+    </Link>
+  );
+}
+
+/* Abertura da página inicial: o título, o Pingu e, embaixo, quatro atalhos que
+   já dizem como está o bandeco, o Circular, os eventos e os professores agora.
+   Tudo calculado com os dados do site (nada fixo no texto). */
+export default function Hero() {
+  const agora = useAgora();
+  const { dados: cardapio } = useCardapio();
+  const { dados: viagens } = useCircular();
+  const { dados: eventos } = useEventos();
+  const { dados: professores } = useProfessores();
+
+  const refeicao = refeicaoAtual(agora);
+  const nome = refeicao === 'jantar' ? 'Jantar' : 'Almoço';
+  const dados = REFEICOES.find((r) => r.nome === nome);
+  const sit = situacaoRefeicao(dados.horario, agora);
+  const hoje = cardapio.dias.find((d) => d.data === agora.iso)?.[refeicao];
+  const linhaBandeco = {
+    servindo: `${nome} até ${sit.fecha}`,
+    antes: `${nome} abre às ${sit.abre}`,
+    encerrado: 'Encerrado por hoje',
+    fechado: 'Fechado no fim de semana',
+  }[sit.estado];
+
+  const p = proximoCircular(agora, viagens);
+  const linhaCircular = p.viagem
+    ? `Sai da FT às ${p.viagem.ft}`
+    : p.semServico
+      ? 'Não circula hoje'
+      : 'Sem mais saídas hoje';
+
+  return (
+    <section className="px-2 pt-2 pb-2 sm:px-4">
+      <div className="mx-auto grid max-w-[1400px] gap-2 lg:grid-cols-12">
+        <div className="flex flex-col items-start gap-6 rounded-[var(--raio-4)] bg-surface p-7 sm:p-10 lg:col-span-7 lg:p-14">
+          <h1 className="titulo text-[clamp(2.4rem,1rem+3.9vw,4.4rem)] leading-[0.96] tracking-[-0.035em]">
+            <span className="rev block" style={{ '--i': 0 }}>
+              Cardápio, circular,
+            </span>
             <span className="rev block" style={{ '--i': 1 }}>
-              Bandeco,
+              eventos e professores
             </span>
             <span className="rev block" style={{ '--i': 2 }}>
-              circular,
-            </span>
-            <span className="rev block" style={{ '--i': 3 }}>
-              eventos e
-            </span>
-            <span className="rev block" style={{ '--i': 4 }}>
-              professores
-            </span>
-            <span className="rev block text-sky" style={{ '--i': 5 }}>
               da FT.
             </span>
           </h1>
           <p
-            className="rev max-w-[48ch] text-corpo-lg text-on-dark/80"
-            style={{ '--i': 6 }}
+            className="rev max-w-[50ch] text-corpo-lg text-muted"
+            style={{ '--i': 3 }}
           >
             O CDI representa os alunos de BSI, TADS e IA. Aqui está o que a
             gente mais responde no corredor: o que tem no bandeco, quando passa
             o próximo ônibus e onde fica cada sala.
           </p>
           <div
-            className="rev flex flex-wrap items-center gap-x-7 gap-y-4"
-            style={{ '--i': 7 }}
+            className="rev flex flex-wrap items-center gap-3"
+            style={{ '--i': 4 }}
           >
-            <Botao variante="bloco-claro" to="/guia">
-              Guia do ingressante
-            </Botao>
-            <Link
-              to="/campus"
-              className="inline-block py-3 font-display font-semibold text-white underline decoration-white/40 underline-offset-[6px] transition-colors duration-[var(--dur-1)] hover:decoration-white"
-            >
+            <Botao to="/guia">Guia do ingressante</Botao>
+            <Botao variante="secundario" to="/campus">
               Vida no campus
-            </Link>
+            </Botao>
           </div>
         </div>
 
-        {/* O Pingu apoiado na base, com um círculo ciano que sai do quadro. */}
-        <div className="relative hidden h-full min-h-[420px] lg:block">
+        <div className="relative flex min-h-[260px] items-end justify-center overflow-hidden rounded-[var(--raio-4)] bg-sky lg:col-span-5 lg:min-h-0">
           <div
-            className="rev-pop absolute right-[-18%] bottom-[-22%] aspect-square w-[118%] rounded-full bg-sky"
-            style={{ '--i': 3 }}
             aria-hidden="true"
+            className="absolute -bottom-[38%] left-1/2 aspect-square w-[92%] -translate-x-1/2 rounded-full bg-white/45"
           />
           <Pinguim
             pose="notebook"
-            className="rev-pop absolute right-[6%] bottom-0 w-[78%]"
-            style={{ '--i': 5 }}
-            loading="eager"
+            animar={false}
             decorativo
+            loading="eager"
+            className="rev-pop relative w-[58%] max-w-[360px] lg:w-[72%]"
+            style={{ '--i': 3 }}
+          />
+        </div>
+
+        <div className="grid gap-2 sm:grid-cols-2 lg:col-span-12 lg:grid-cols-4">
+          <Atalho
+            i={5}
+            to="/campus#cardapio"
+            tom="branco"
+            titulo="Bandeco"
+            linha={linhaBandeco}
+            detalhe={hoje ? hoje.padrao.principal : dados.valor}
+          />
+          <Atalho
+            i={6}
+            to="/campus#circular"
+            tom="marinho"
+            titulo="Circular"
+            linha={linhaCircular}
+            detalhe={
+              p.viagem
+                ? `${formataEspera(p.espera)} · ônibus ${p.viagem.onibus}`
+                : 'Todos os horários'
+            }
+          />
+          <Atalho
+            i={7}
+            to="/eventos"
+            tom="azul"
+            titulo="Eventos"
+            linha={eventos[0] ? eventos[0].data : 'Nenhum marcado'}
+            detalhe={
+              eventos[0] ? eventos[0].nome : 'Os avisos saem no Instagram'
+            }
+          />
+          <Atalho
+            i={8}
+            to="/professores"
+            tom="cinza"
+            titulo="Professores"
+            linha={`${professores.length} docentes`}
+            detalhe="Busca por área de pesquisa"
           />
         </div>
       </div>
-
-      <nav
-        aria-label="Atalhos da página inicial"
-        className="relative border-t border-white/15 bg-dark"
-      >
-        <ul className="gutter mx-auto grid max-w-page grid-cols-2 lg:grid-cols-4">
-          {ATALHOS.map(([n, nome, texto, to], i) => (
-            <li
-              key={to}
-              className="rev border-white/15 not-first:border-l max-lg:nth-[3]:border-l-0 max-lg:nth-[n+3]:border-t"
-              style={{ '--i': 8 + i }}
-            >
-              <Link
-                to={to}
-                className="group flex h-full flex-col gap-3 px-4 py-5 transition-colors duration-[var(--dur-2)] hover:bg-sky hover:text-dark sm:px-6 sm:py-7"
-              >
-                <span className="flex items-center justify-between font-mono text-legenda text-sky transition-colors group-hover:text-dark">
-                  {n}
-                  <Icon
-                    name="arrow_outward"
-                    className="!text-[20px] transition-transform duration-[var(--dur-2)] ease-[var(--ease-saida)] group-hover:translate-x-1 group-hover:-translate-y-1"
-                  />
-                </span>
-                <span className="titulo text-titulo-3 text-white transition-colors group-hover:text-dark sm:text-titulo-2">
-                  {nome}
-                </span>
-                <span className="text-corpo-s text-on-dark/65 transition-colors group-hover:text-dark/80">
-                  {texto}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
     </section>
   );
 }

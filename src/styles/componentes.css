@@ -127,14 +127,16 @@
   }
 
   /* ── Card ─────────────────────────────────────────────────────────
-     Uiverse.io by Sujitkavaiya · Cards/Sujitkavaiya_mighty-pig-81.html
-     Fundo branco, sombra leve e borda que fica azul no hover. */
+     Peça chapada: fundo branco, borda fina e cantos grandes, sem sombra
+     (a versão com sombra cinza em tudo era a cara de template). Quando
+     "interativo", a borda fica azul no hover. */
   .card {
     background: var(--surface);
-    border-radius: 1rem;
-    box-shadow: 0.3em 0.3em 0.7em #00000012;
-    border: 0.15em solid var(--line);
-    transition: border 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: var(--raio-3);
+    border: 1px solid var(--line);
+    transition:
+      border-color var(--dur-2) var(--ease-saida),
+      background-color var(--dur-2) var(--ease-saida);
   }
   .card.card-interativo:hover,
   .card.card-interativo:focus-visible {

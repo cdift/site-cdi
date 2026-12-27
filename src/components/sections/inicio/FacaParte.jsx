@@ -16,11 +16,11 @@ export default function FacaParte() {
       descricao="O CDI é feito por alunos. Veja o que cada área faz e escolha onde você mais combina."
     >
       <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-10">
-        <ul className="grid content-start gap-x-10 sm:grid-cols-2">
+        <ul className="grid content-start gap-2 sm:grid-cols-2">
           {AREAS.map((a) => (
-            <li key={a.area} className="border-t-2 border-dark py-5">
+            <li key={a.area} className="rounded-[var(--raio-3)] bg-surface p-5">
               <h3 className="titulo text-titulo-3">{a.area}</h3>
-              <p className="mt-1 text-corpo-s text-dark/85">{a.texto}</p>
+              <p className="mt-1 text-corpo-s text-muted">{a.texto}</p>
             </li>
           ))}
         </ul>

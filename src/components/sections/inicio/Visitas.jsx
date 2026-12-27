@@ -44,7 +44,7 @@ export default function Visitas() {
           {FOTOS.map((src, k) => (
             <li
               key={src}
-              className={`h-[260px] w-[78%] shrink-0 snap-center overflow-hidden rounded-[var(--raio-2)] sm:w-[46%] lg:h-auto lg:w-auto ${LUGAR[k]}`}
+              className={`h-[260px] w-[78%] shrink-0 snap-center overflow-hidden rounded-[var(--raio-3)] sm:w-[46%] lg:h-auto lg:w-auto ${LUGAR[k]}`}
             >
               <img
                 src={src}

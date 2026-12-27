@@ -28,12 +28,12 @@ export default function Membros() {
       />
       <ul
         key={area}
-        className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3 animate__animated animate__fadeIn animate__faster"
+        className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 animate__animated animate__fadeIn animate__faster"
       >
         {pessoas.map((p) => (
           <li
             key={p.nome}
-            className="flex items-center gap-4 border-t border-line py-3"
+            className="flex items-center gap-4 rounded-[var(--raio-3)] bg-surface p-3"
           >
             <img
               src={p.foto}

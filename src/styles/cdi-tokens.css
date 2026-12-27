@@ -25,6 +25,7 @@
   --raio-1: 0.5rem; /* campos, chips quadrados */
   --raio-2: 1rem; /* cards (já é o do .card) */
   --raio-3: 1.75rem; /* painéis grandes, fotos */
+  --raio-4: 2.25rem; /* painéis de seção, com margem lateral */
   --raio-pilula: 999px; /* botões, abas, selos */
   --arco: 999px 999px 1rem 1rem; /* foto em arco (já usada em "Sobre") */
 

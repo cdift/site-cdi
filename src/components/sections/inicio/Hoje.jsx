@@ -53,7 +53,7 @@ function Tiquete({ agora, cardapio }) {
   return (
     <Link
       to="/campus#cardapio"
-      className="card card-interativo rev group flex flex-col overflow-hidden lg:row-span-2"
+      className="card card-interativo rev group flex flex-col overflow-hidden"
       style={{ '--furo': 'var(--bg)' }}
     >
       <div className="flex flex-col gap-2.5 p-6">
@@ -105,7 +105,7 @@ function CardCircular({ agora, viagens }) {
   return (
     <Link
       to="/campus#circular"
-      className="rev group flex flex-col gap-5 rounded-[var(--raio-2)] bg-dark p-6 text-on-dark transition-colors duration-[var(--dur-2)] hover:bg-dark-2 sm:p-8"
+      className="rev group flex flex-col gap-5 rounded-[var(--raio-3)] bg-dark p-6 text-on-dark transition-colors duration-[var(--dur-2)] hover:bg-dark-2 sm:p-8"
       style={{ '--i': 1 }}
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -154,10 +154,15 @@ function ProximoEvento() {
   if (!ev)
     return (
       <div
-        className="rev flex items-center gap-5 border-t-2 border-fg pt-6"
+        className="rev flex flex-col items-start justify-between gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 sm:p-8"
         style={{ '--i': 2 }}
       >
-        <Pinguim pose="dormindo" largura={110} decorativo className="shrink-0" />
+        <Pinguim
+          pose="dormindo"
+          largura={150}
+          decorativo
+          className="shrink-0"
+        />
         <div className="flex flex-col items-start gap-2">
           <h3 className="titulo text-titulo-3">Nenhum evento marcado</h3>
           <p className="text-corpo-s text-muted">
@@ -173,7 +178,7 @@ function ProximoEvento() {
   return (
     <Link
       to="/eventos"
-      className="rev group flex flex-col gap-4 border-t-2 border-fg pt-6"
+      className="rev group flex flex-col gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 transition-colors duration-[var(--dur-2)] hover:bg-surface sm:p-8"
       style={{ '--i': 2 }}
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -206,12 +211,12 @@ export default function Hoje() {
             do Circular em dias úteis.
           </p>
         </header>
-        <div className="grid gap-x-6 gap-y-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
+        <div className="grid gap-3 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,0.8fr)]">
           <Tiquete agora={agora} cardapio={cardapio} />
           <CardCircular agora={agora} viagens={viagens} />
           <ProximoEvento />
         </div>
-        <ul className="mt-12 flex flex-wrap gap-x-8 gap-y-1 border-t border-line pt-6">
+        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-1">
           <li className="py-2">
             <Botao variante="link" href={LINKS.intercampReserva}>
               Reservar o Intercamp

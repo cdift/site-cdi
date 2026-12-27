@@ -16,8 +16,8 @@ const NUMEROS = [
    valores em três colunas (não são uma sequência, então sem numeração). */
 export default function Sobre() {
   return (
-    <section id="sobre" className="bg-surface">
-      <div className="gutter mx-auto max-w-page py-16 sm:py-24">
+    <section id="sobre" className="px-2 py-2 sm:px-4">
+      <div className="mx-auto max-w-[1400px] rounded-[var(--raio-4)] bg-surface px-5 py-12 sm:px-10 sm:py-16 lg:px-14 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-20">
           <div className="flex flex-col gap-8">
             <h2 className="titulo max-w-[16ch] text-titulo-xl">
@@ -30,12 +30,15 @@ export default function Sobre() {
                 </p>
               ))}
             </div>
-            <dl className="rev mt-2 flex gap-x-10 border-t-2 border-fg pt-6 sm:gap-x-16">
-              {NUMEROS.map(([n, t]) => (
-                <div key={t} className="flex flex-col-reverse gap-1">
+            <dl className="rev mt-2 grid grid-cols-2 gap-3">
+              {NUMEROS.map(([n, t], k) => (
+                <div
+                  key={t}
+                  className={`flex flex-col-reverse gap-2 rounded-[var(--raio-3)] p-5 ${k === 0 ? 'bg-accent-soft' : 'bg-sky-soft'}`}
+                >
                   <dt className="max-w-[14ch] text-corpo-s text-muted">{t}</dt>
                   <dd
-                    className="titulo text-[clamp(3.6rem,2rem+6vw,6.5rem)] leading-[0.9] tracking-[-0.04em] text-dark tabular-nums"
+                    className="titulo text-[clamp(3.4rem,2rem+5vw,5.5rem)] leading-[0.9] tracking-[-0.04em] tabular-nums"
                     data-contar={n}
                   >
                     0
@@ -60,7 +63,7 @@ export default function Sobre() {
           </div>
         </div>
 
-        <dl className="mt-16 grid gap-x-10 gap-y-8 border-t border-line pt-8 md:grid-cols-3">
+        <dl className="mt-12 grid gap-x-10 gap-y-8 rounded-[var(--raio-3)] bg-bg p-6 sm:p-10 md:grid-cols-3">
           {MISSOES.map((m) => (
             <div key={m.titulo} className="flex flex-col gap-2">
               <dt className="titulo text-titulo-2">{m.titulo}</dt>
