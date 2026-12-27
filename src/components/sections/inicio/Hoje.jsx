@@ -53,7 +53,7 @@ function Tiquete({ agora, cardapio }) {
   return (
     <Link
       to="/campus#cardapio"
-      className="card card-interativo rev group flex flex-col overflow-hidden"
+      className="card card-interativo group flex flex-col overflow-hidden"
       style={{ '--furo': 'var(--bg)' }}
     >
       <div className="flex flex-col gap-2.5 p-6">
@@ -72,7 +72,7 @@ function Tiquete({ agora, cardapio }) {
             : 'O restaurante do Campus I não abre neste horário.'}
         </p>
       </div>
-      <div className="picote" aria-hidden="true" />
+      <div className="picote mt-auto" aria-hidden="true" />
       <div className="flex items-end justify-between gap-3 px-6 pt-6 pb-3">
         <div>
           <span className="rotulo">Opção vegana</span>
@@ -105,8 +105,7 @@ function CardCircular({ agora, viagens }) {
   return (
     <Link
       to="/campus#circular"
-      className="rev group flex flex-col gap-5 rounded-[var(--raio-3)] bg-dark p-6 text-on-dark transition-colors duration-[var(--dur-2)] hover:bg-dark-2 sm:p-8"
-      style={{ '--i': 1 }}
+      className="group flex flex-col gap-5 rounded-[var(--raio-3)] bg-dark p-6 text-on-dark transition-colors duration-[var(--dur-2)] hover:bg-dark-2 sm:p-8"
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <span className="rotulo !text-on-dark/70">Circular Unicamp</span>
@@ -153,10 +152,7 @@ function ProximoEvento() {
   const ev = eventos[0];
   if (!ev)
     return (
-      <div
-        className="rev flex flex-col items-start justify-between gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 sm:p-8"
-        style={{ '--i': 2 }}
-      >
+      <div className="flex flex-col items-start justify-between gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 sm:p-8">
         <Pinguim
           pose="dormindo"
           largura={150}
@@ -178,8 +174,7 @@ function ProximoEvento() {
   return (
     <Link
       to="/eventos"
-      className="rev group flex flex-col gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 transition-colors duration-[var(--dur-2)] hover:bg-surface sm:p-8"
-      style={{ '--i': 2 }}
+      className="group flex flex-col gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 transition-colors duration-[var(--dur-2)] hover:bg-surface sm:p-8"
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <span className="rotulo">Próximo evento</span>
@@ -203,10 +198,10 @@ export default function Hoje() {
 
   return (
     <section id="hoje" className="py-16 sm:py-24">
-      <div className="gutter mx-auto max-w-page">
+      <div className="coluna">
         <header className="mb-10 flex flex-col gap-5 sm:mb-14 md:flex-row md:items-end md:justify-between">
           <h2 className="titulo text-titulo-xl">Hoje no campus</h2>
-          <p className="max-w-[40ch] font-mono text-rotulo tracking-[0.04em] text-muted">
+          <p className="max-w-[40ch] text-corpo-s text-muted">
             Cardápio atualizado sozinho a partir do site da Prefeitura. Horários
             do Circular em dias úteis.
           </p>

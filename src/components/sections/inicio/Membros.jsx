@@ -39,7 +39,7 @@ export default function Membros() {
               src={p.foto}
               alt=""
               loading="lazy"
-              className="size-14 shrink-0 rounded-full bg-avatar object-cover"
+              className="foto size-14 shrink-0 rounded-full bg-avatar object-cover"
             />
             <div className="flex min-w-0 flex-col">
               <p className="font-display font-semibold">{p.nome}</p>

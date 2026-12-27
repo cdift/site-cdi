@@ -24,10 +24,7 @@ export default function FacaParte() {
             </li>
           ))}
         </ul>
-        <aside
-          className="rev-pop relative mt-[60px] flex flex-col items-start gap-4 self-start rounded-[var(--raio-3)] bg-dark p-7 pt-[104px] text-on-dark lg:sticky lg:top-24 lg:mt-[70px]"
-          style={{ '--i': 2 }}
-        >
+        <aside className="relative mt-[60px] flex flex-col items-start gap-4 self-start rounded-[var(--raio-3)] bg-dark p-7 pt-[104px] text-on-dark lg:sticky lg:top-24 lg:mt-[70px]">
           <Pinguim
             pose="joinha"
             alt="Pinguim do CDI fazendo joinha"

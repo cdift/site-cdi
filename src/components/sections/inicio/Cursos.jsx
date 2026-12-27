@@ -73,12 +73,12 @@ export default function Cursos() {
         </div>
       </article>
 
-      <div className="mt-2 overflow-x-auto rounded-[var(--raio-3)]">
-        <table className="tabela-dados min-w-[560px] !rounded-none !border-0">
+      <div className="-mx-3 mt-2 overflow-x-auto rounded-[var(--raio-3)] sm:mx-0">
+        <table className="tabela-dados sm:min-w-[560px] !rounded-none !border-0">
           <caption className="sr-only">Comparativo dos cursos</caption>
           <thead>
             <tr>
-              <th className="w-[22%]" />
+              <td className="w-[22%]" />
               {CURSOS.map((x) => (
                 <th key={x.sigla} scope="col">
                   {x.sigla}

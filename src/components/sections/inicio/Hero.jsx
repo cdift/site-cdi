@@ -30,20 +30,22 @@ function Atalho({ to, titulo, linha, detalhe, tom, i }) {
   return (
     <Link
       to={to}
-      className={`rev group flex min-h-[148px] flex-col justify-between gap-6 rounded-[var(--raio-3)] p-5 transition-colors duration-[var(--dur-2)] ${TONS[tom]}`}
+      className={`rev group flex min-h-[124px] flex-col justify-between gap-4 rounded-[var(--raio-3)] p-4 transition-colors duration-[var(--dur-2)] sm:min-h-[148px] sm:gap-6 sm:p-5 ${TONS[tom]}`}
       style={{ '--i': i }}
     >
-      <span className="flex items-start justify-between gap-3">
-        <span className="titulo text-titulo-2">{titulo}</span>
+      <span className="flex items-start justify-between gap-2">
+        <span className="titulo min-w-0 text-titulo-3 sm:text-titulo-2">
+          {titulo}
+        </span>
         <span
-          className={`grid size-9 shrink-0 place-items-center rounded-full transition-transform duration-[var(--dur-2)] ease-[var(--ease-saida)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${tom === 'marinho' ? 'bg-sky text-dark' : 'bg-fg text-white'}`}
+          className={`grid size-7 shrink-0 sm:size-9 place-items-center rounded-full transition-transform duration-[var(--dur-2)] ease-[var(--ease-saida)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${tom === 'marinho' ? 'bg-sky text-dark' : 'bg-fg text-white'}`}
         >
           <Icon name="arrow_outward" className="!text-[18px]" />
         </span>
       </span>
       <span className="flex flex-col gap-0.5">
         <span
-          className={`font-mono text-corpo font-medium ${tom === 'marinho' ? 'text-sky' : 'text-fg'}`}
+          className={`font-mono text-corpo-s font-medium sm:text-corpo ${tom === 'marinho' ? 'text-sky' : 'text-fg'}`}
         >
           {linha}
         </span>
@@ -91,15 +93,15 @@ export default function Hero() {
   return (
     <section className="px-2 pt-2 pb-2 sm:px-4">
       <div className="mx-auto grid max-w-[1400px] gap-2 lg:grid-cols-12">
-        <div className="flex flex-col items-start gap-6 rounded-[var(--raio-4)] bg-surface p-7 sm:p-10 lg:col-span-7 lg:p-14">
-          <h1 className="titulo text-[clamp(2.4rem,1rem+3.9vw,4.4rem)] leading-[0.96] tracking-[-0.035em]">
-            <span className="rev block" style={{ '--i': 0 }}>
+        <div className="flex flex-col items-start gap-5 rounded-[var(--raio-4)] bg-surface p-5 pt-7 sm:gap-6 sm:p-10 lg:col-span-7 lg:py-14 lg:pr-8 lg:pl-16">
+          <h1 className="titulo text-[clamp(2.3rem,1rem+3.9vw,4.4rem)] leading-[0.98] tracking-[-0.035em]">
+            <span className="rev max-sm:inline sm:block" style={{ '--i': 0 }}>
               Cardápio, circular,
-            </span>
-            <span className="rev block" style={{ '--i': 1 }}>
+            </span>{' '}
+            <span className="rev max-sm:inline sm:block" style={{ '--i': 1 }}>
               eventos e professores
-            </span>
-            <span className="rev block" style={{ '--i': 2 }}>
+            </span>{' '}
+            <span className="rev max-sm:inline sm:block" style={{ '--i': 2 }}>
               da FT.
             </span>
           </h1>
@@ -116,13 +118,13 @@ export default function Hero() {
             style={{ '--i': 4 }}
           >
             <Botao to="/guia">Guia do ingressante</Botao>
-            <Botao variante="secundario" to="/campus">
+            <Botao variante="secundario" to="/campus" className="max-sm:hidden">
               Vida no campus
             </Botao>
           </div>
         </div>
 
-        <div className="relative flex min-h-[260px] items-end justify-center overflow-hidden rounded-[var(--raio-4)] bg-sky lg:col-span-5 lg:min-h-0">
+        <div className="relative flex min-h-[220px] items-end justify-center overflow-hidden rounded-[var(--raio-4)] bg-sky max-lg:order-last lg:col-span-5 lg:min-h-0">
           <div
             aria-hidden="true"
             className="absolute -bottom-[38%] left-1/2 aspect-square w-[92%] -translate-x-1/2 rounded-full bg-white/45"
@@ -132,12 +134,12 @@ export default function Hero() {
             animar={false}
             decorativo
             loading="eager"
-            className="rev-pop relative w-[58%] max-w-[360px] lg:w-[72%]"
+            className="rev-pop relative w-[52%] max-w-[300px] lg:w-[72%] lg:max-w-[360px]"
             style={{ '--i': 3 }}
           />
         </div>
 
-        <div className="grid gap-2 sm:grid-cols-2 lg:col-span-12 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 lg:col-span-12 lg:grid-cols-4">
           <Atalho
             i={5}
             to="/campus#cardapio"
