@@ -26,14 +26,8 @@ export default function Duvidas() {
   return (
     <section id="duvidas" className="bg-bg-2 py-16 sm:py-24">
       <div className="gutter mx-auto grid max-w-page gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start lg:gap-16">
-        <header className="rev flex flex-col items-start gap-3.5">
-          <Pinguim
-            pose="duvida"
-            largura={150}
-            alt="Pinguim do CDI com uma dúvida"
-            className="-mb-1"
-          />
-          <h2 className="titulo max-w-[16ch] text-titulo-2">
+        <header className="flex flex-col items-start gap-4">
+          <h2 className="titulo max-w-[14ch] text-titulo-xl">
             As perguntas que mais chegam no corredor
           </h2>
           <p className="max-w-[36ch] text-muted">
@@ -43,8 +37,14 @@ export default function Duvidas() {
           <Botao variante="secundario" to="/guia">
             Abrir o guia completo
           </Botao>
+          <Pinguim
+            pose="duvida"
+            largura={170}
+            alt="Pinguim do CDI com uma dúvida"
+            className="mt-6 hidden lg:block"
+          />
         </header>
-        <div className="rev" style={{ '--i': 1 }}>
+        <div>
           <Acordeao id="duvidas" itens={itens} inicial={0} />
         </div>
       </div>

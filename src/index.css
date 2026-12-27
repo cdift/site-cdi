@@ -82,6 +82,11 @@
     font-weight: 800;
     letter-spacing: -0.015em;
   }
+  /* Títulos grandes: mais apertados (o hero e as aberturas de página). */
+  .text-titulo-xl,
+  .text-titulo-pagina {
+    letter-spacing: -0.03em;
+  }
 }
 
 @layer components {

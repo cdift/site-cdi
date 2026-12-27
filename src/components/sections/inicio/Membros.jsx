@@ -15,7 +15,7 @@ export default function Membros() {
     g.pessoas.map((p) => ({ ...p, grupo: g.grupo }))
   );
   return (
-    <Secao id="membros" fundo="faixa" titulo="Membros da gestão atual">
+    <Secao id="membros" titulo="Membros da gestão atual">
       <Filtro
         rotulo="Filtrar por área"
         valor={area}
@@ -28,15 +28,18 @@ export default function Membros() {
       />
       <ul
         key={area}
-        className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 animate__animated animate__fadeIn animate__faster"
+        className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3 animate__animated animate__fadeIn animate__faster"
       >
         {pessoas.map((p) => (
-          <li key={p.nome} className="flex items-center gap-4 card p-3">
+          <li
+            key={p.nome}
+            className="flex items-center gap-4 border-t border-line py-3"
+          >
             <img
               src={p.foto}
               alt=""
               loading="lazy"
-              className="size-16 shrink-0 rounded-xl bg-avatar object-cover"
+              className="size-14 shrink-0 rounded-full bg-avatar object-cover"
             />
             <div className="flex min-w-0 flex-col">
               <p className="font-display font-semibold">{p.nome}</p>

@@ -2,41 +2,36 @@ import Botao from '../../common/Botao.jsx';
 import { IMAGENS } from '../../../data/imagens.js';
 import { LUGARES } from '../../../data/inicio.js';
 
-/* Fotos de visitas e eventos numa faixa que roda devagar (design system:
-   .fotos-roda + .letreiro). Pausa com o mouse em cima ou com foco; com
-   "reduzir movimento" vira uma faixa que rola para o lado. A segunda cópia
-   é só para o loop não ter emenda (aria-hidden). */
+/* Fotos de visitas e integrações em uma colagem de tamanhos diferentes
+   (no celular, uma fileira que rola para o lado, com encaixe). Parada de
+   propósito: a foto é o conteúdo, não precisa correr sozinha. */
 const FOTOS = [...IMAGENS.visitas, ...IMAGENS.realizados['Integrações']].slice(
   0,
-  10
+  4
 );
 
-function Faixa({ copia = false }) {
-  return (
-    <div className="letreiro-faixa" aria-hidden={copia || undefined}>
-      {FOTOS.map((src) => (
-        <figure key={src}>
-          <img src={src} alt="" loading="lazy" />
-        </figure>
-      ))}
-    </div>
-  );
-}
+/* Posição de cada foto na grade de 6 colunas do desktop. */
+const LUGAR = [
+  'lg:col-span-3 lg:row-span-2',
+  'lg:col-span-3',
+  'lg:col-span-2',
+  'lg:col-span-1',
+];
 
 export default function Visitas() {
   return (
     <section
       id="visitas"
       aria-labelledby="visitas-titulo"
-      className="overflow-hidden pt-16 pb-[88px] sm:pt-24"
+      className="py-16 sm:py-24"
     >
       <div className="gutter mx-auto max-w-page">
-        <header className="rev mb-7 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-          <div className="flex flex-col gap-3">
-            <h2 id="visitas-titulo" className="titulo text-titulo-2">
+        <header className="mb-10 flex flex-col gap-5 sm:mb-14 md:flex-row md:items-end md:justify-between md:gap-12">
+          <div className="flex max-w-[760px] flex-col gap-4">
+            <h2 id="visitas-titulo" className="titulo text-titulo-xl">
               O que a gente já fez
             </h2>
-            <p className="text-corpo-lg text-muted">
+            <p className="max-w-[56ch] text-corpo-lg text-muted">
               Integrações, workshops e visitas técnicas a{' '}
               {LUGARES.join(', ').replace(/, ([^,]*)$/, ' e $1')}.
             </p>
@@ -45,10 +40,21 @@ export default function Visitas() {
             Ver eventos realizados
           </Botao>
         </header>
-      </div>
-      <div className="fotos-roda letreiro py-4">
-        <Faixa />
-        <Faixa copia />
+        <ul className="rev -mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 lg:mx-0 lg:grid lg:auto-rows-[200px] lg:grid-cols-6 lg:gap-4 lg:overflow-visible lg:px-0">
+          {FOTOS.map((src, k) => (
+            <li
+              key={src}
+              className={`h-[260px] w-[78%] shrink-0 snap-center overflow-hidden rounded-[var(--raio-2)] sm:w-[46%] lg:h-auto lg:w-auto ${LUGAR[k]}`}
+            >
+              <img
+                src={src}
+                alt=""
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
