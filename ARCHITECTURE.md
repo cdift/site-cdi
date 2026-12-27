@@ -25,7 +25,7 @@ Este documento descreve a estrutura de pastas e as convenções que a equipe dev
   - **`typography.css`**: Fontes (Overpass nos títulos e no texto, Overpass Mono nos dados) e a escala de tamanhos (`text-display`, `text-titulo-1` a `3`, `text-corpo-*`, `text-legenda`, `text-rotulo`).
 - **`utils/`**: Funções auxiliares (helpers), formatadores e utilitários genéricos não ligados ao React (`tempo`, `circular`, `rolagem`, `texto`).
 
-Fora de `src/`, a pasta `public/` guarda apenas o `favicon.svg`.
+Fora de `src/`, a pasta `public/` guarda o ícone (`favicon.png`), a imagem de prévia (`og-pinguim.png`) e os arquivos de SEO.
 
 ## Padrões e Convenções
 
