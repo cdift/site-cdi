@@ -18,15 +18,14 @@ export default function Campus() {
     <>
       <CabecalhoPagina
         titulo="Bandeco, circular e Intercamp"
+        base
         texto="O que tem para comer hoje, quando passa o próximo ônibus entre FT, FCA e AABB e como reservar a viagem para Campinas."
       >
-        <div className="relative hidden h-[180px] overflow-hidden lg:block">
-          <Pinguim
-            pose="correndo"
-            decorativo
-            className="absolute bottom-0 left-1/2 w-[170px]"
-          />
-        </div>
+        <Pinguim
+          pose="correndo"
+          decorativo
+          className="rev-pop ml-auto hidden w-[190px] lg:block"
+        />
       </CabecalhoPagina>
       <Sumario itens={SUMARIO} />
       <Restaurante />

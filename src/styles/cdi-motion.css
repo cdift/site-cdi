@@ -13,11 +13,11 @@
    Origem de cada efeito:
      [SIU]  Status Is Up (statusisup.com)  → curva, ticker, sombra de bloco, ponto vivo
      [SAN]  Sanwa (tochi-sanwa.jp)         → fadein mola, popfade, blurfade, anel, loop de fotos, traço desenhado
-     [CDI]  já existe no site              → useRevelar, glider das abas, barra do menu, acordeão
+     [CDI]  já existe no site              → glider das abas, barra do menu, acordeão
    ───────────────────────────────────────────────────────────────────── */
 
 /* ── Entrada ao rolar ─────────────────────────────────────────────────
-   Na página React use useRevelar (GSAP). Em HTML estático, esta versão:
+   Na página React, o hook useEntradas faz isto:
    um IntersectionObserver põe .is-in quando o bloco aparece (ver
    cdi-motion.js). O atraso vem de style="--i:2". */
 html.js .rev {
@@ -166,17 +166,6 @@ html:not(.js) .desenhar line {
   stroke-dashoffset: 0;
 }
 
-/* ── Rotação lenta ────────────────────────────────────────────────── */
-/* [SAN] selo "SCROLL DOWN" que gira */
-.girar-lento {
-  animation: cdi-girar 14s linear infinite;
-}
-@keyframes cdi-girar {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 /* ── Mascote (Pingu) ──────────────────────────────────────────────────
    Cada pose tem UM movimento, escolhido por significado (ver guia do mascote). */
 .pg {
@@ -314,7 +303,6 @@ html:not(.js) .desenhar line {
     transition: none;
   }
   .letreiro-faixa,
-  .girar-lento,
   .pg-flutuar,
   .pg-respirar,
   .pg-correr,

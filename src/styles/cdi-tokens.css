@@ -54,7 +54,7 @@
   --dur-3: 450ms; /* entrada de bloco ao rolar */
   --dur-4: 650ms; /* entrada de hero, desfoque */
   --dur-loop: 3.2s; /* flutuar do mascote */
-  --revelar-y: 12px; /* igual ao useRevelar atual (gsap.from y:12) */
+  --revelar-y: 12px; /* distância da entrada .rev */
   --revelar-y-mola: 20px; /* variante Sanwa */
   --escalonar: 60ms; /* atraso entre itens de uma lista */
 }

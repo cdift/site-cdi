@@ -17,17 +17,17 @@ export default function Restaurante() {
       descricao="Cardápio atualizado automaticamente a partir do site da Prefeitura do campus."
     >
       <div className="flex flex-col gap-6">
-        <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
+        <ul className="grid gap-x-10 gap-y-6 sm:grid-cols-3">
           {REFEICOES.map((r) => {
             const aberto =
               situacaoRefeicao(r.horario, agora).estado === 'servindo';
             return (
-              <li key={r.nome} className="flex flex-col gap-1 bg-surface p-5">
+              <li key={r.nome} className="flex flex-col gap-1 border-t-2 border-fg pt-4">
                 <span className="flex items-center justify-between gap-2">
                   <span className="font-display font-semibold">{r.nome}</span>
                   {aberto && <Selo tipo="agora">servindo</Selo>}
                 </span>
-                <span className="font-mono text-corpo-lg tabular-nums">
+                <span className="font-mono text-titulo-2 tabular-nums">
                   {r.horario.replace(' - ', '–')}
                 </span>
                 <span className="font-mono text-corpo-s text-muted">

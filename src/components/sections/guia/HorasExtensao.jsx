@@ -25,9 +25,9 @@ export default function HorasExtensao() {
         {blocos.map((b) => (
           <div
             key={b.titulo}
-            className="flex flex-col gap-4 border-t border-fg pt-6"
+            className="flex flex-col gap-4 border-t-2 border-fg pt-6"
           >
-            <h3 className="titulo text-titulo-3">{b.titulo}</h3>
+            <h3 className="titulo text-titulo-2">{b.titulo}</h3>
             {b.textos.map((t) => (
               <p key={t.slice(0, 12)} className="text-muted">
                 {t}

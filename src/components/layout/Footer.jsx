@@ -45,20 +45,29 @@ export default function Footer() {
     ['LinkedIn', 'CDI-FT Unicamp', LINKS.linkedin, IMAGENS.redes.linkedin],
   ];
   return (
-    <footer
-      id="contato"
-      className="relative overflow-hidden bg-dark text-on-dark"
-    >
-      {/* Pingu correndo pela borda de cima (design system: .pg-correr). */}
+    <footer id="contato" className="relative bg-dark text-on-dark">
+      {/* Marca d'água da logo, como no hero da home. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 overflow-hidden"
+      >
+        <img
+          src={IMAGENS.logoBranco}
+          alt=""
+          className="absolute -right-[8%] -bottom-[14%] w-[52%] max-w-[700px] rotate-6 opacity-[0.05] select-none"
+        />
+      </div>
+      {/* O Pingu parado em cima da borda do rodapé. */}
       <Pinguim
-        pose="correndo"
+        pose="base"
         decorativo
-        className="pointer-events-none absolute top-2.5 left-0 w-24 max-md:!hidden"
+        animar={false}
+        className="pointer-events-none absolute right-[8%] bottom-full w-[104px] max-md:!hidden"
       />
-      <div className="gutter mx-auto max-w-page pt-[72px] pb-8 md:pt-[124px]">
+      <div className="gutter relative mx-auto max-w-page pt-[72px] pb-8 md:pt-[104px]">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1fr)]">
           <div className="flex flex-col gap-5">
-            <h2 className="titulo max-w-[16ch] text-titulo-2 text-white">
+            <h2 className="titulo max-w-[16ch] text-titulo-xl text-white">
               Dúvida, ideia ou reclamação? Fala com a gente.
             </h2>
             <p className="max-w-[44ch] text-on-dark/75">
@@ -96,7 +105,7 @@ export default function Footer() {
                 <li key={i.to}>
                   <Link
                     to={i.to}
-                    className="text-on-dark/85 hover:text-white hover:underline underline-offset-4"
+                    className="inline-block py-1 text-on-dark/85 hover:text-white hover:underline underline-offset-4"
                   >
                     {i.label}
                   </Link>

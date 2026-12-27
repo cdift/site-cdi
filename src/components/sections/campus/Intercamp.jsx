@@ -24,20 +24,20 @@ export default function Intercamp() {
         <ul className="flex flex-col divide-y divide-line border-y border-line">
           {INTERCAMP_DICAS.map(([ic, t]) => (
             <li key={ic} className="flex gap-4 py-4">
-              <Icon name={ic} className="mt-0.5 shrink-0 text-muted" />
+              <Icon name={ic} className="mt-0.5 shrink-0 text-accent" />
               <span>{t}</span>
             </li>
           ))}
         </ul>
         <div className="flex flex-col gap-3">
           {INTERCAMP_HORARIOS.map((h) => (
-            <div key={h.trajeto} className="card p-5">
-              <p className="mb-3 font-display font-semibold">{h.trajeto}</p>
+            <div key={h.trajeto} className="border-t-2 border-fg pt-4 pb-3">
+              <p className="titulo mb-3 text-titulo-3">{h.trajeto}</p>
               <ul className="flex flex-wrap gap-2">
                 {h.saidas.split(' · ').map((s) => (
                   <li
                     key={s}
-                    className="rounded-md bg-bg px-2 py-1 font-mono text-corpo-s tabular-nums"
+                    className="rounded-md bg-surface px-2.5 py-1.5 font-mono text-corpo-s tabular-nums"
                   >
                     {s}
                   </li>

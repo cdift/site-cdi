@@ -25,7 +25,7 @@ const COLUNAS = [
 function ProximaSaida({ agora, viagens }) {
   const p = proximoCircular(agora, viagens);
   return (
-    <div className="flex flex-col gap-4 rounded-2xl bg-dark p-6 text-on-dark sm:p-8 lg:sticky lg:top-24">
+    <div className="flex flex-col gap-4 rounded-[var(--raio-3)] bg-dark p-6 text-on-dark sm:p-8 lg:sticky lg:top-24">
       <p className="inline-flex items-center gap-2 font-mono text-rotulo uppercase tracking-[0.08em] text-on-dark/70">
         Próxima saída da FT
       </p>
@@ -71,7 +71,7 @@ export default function Circular() {
   const proxN = p.viagem?.n;
 
   return (
-    <Secao id="circular" fundo="faixa" titulo="Quando passa o próximo ônibus">
+    <Secao id="circular" fundo="branco" titulo="Quando passa o próximo ônibus">
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,340px)_minmax(0,1fr)]">
         <ProximaSaida agora={agora} viagens={viagens} />
 
