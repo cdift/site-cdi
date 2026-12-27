@@ -21,11 +21,11 @@ export default function HorasExtensao() {
   ];
   return (
     <Secao id="horas" titulo="Além das disciplinas">
-      <div className="grid gap-10 md:grid-cols-2 md:gap-14">
+      <div className="grid gap-2 md:grid-cols-2">
         {blocos.map((b) => (
           <div
             key={b.titulo}
-            className="flex flex-col gap-4 border-t-2 border-fg pt-6"
+            className="flex flex-col gap-4 rounded-[var(--raio-3)] bg-surface p-6 sm:p-8"
           >
             <h3 className="titulo text-titulo-2">{b.titulo}</h3>
             {b.textos.map((t) => (

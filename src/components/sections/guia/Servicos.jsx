@@ -11,14 +11,14 @@ export default function Servicos() {
       fundo="branco"
       titulo="Links que você vai usar o semestre todo"
     >
-      <ul className="grid gap-x-12 lg:grid-cols-2">
+      <ul className="grid gap-2 lg:grid-cols-2">
         {SERVICOS.map((s) => (
-          <li key={s.titulo} className="border-t border-line">
+          <li key={s.titulo}>
             <a
               href={s.link}
               target="_blank"
               rel="noopener"
-              className="group grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-4 py-6 transition-colors duration-[var(--dur-2)] hover:bg-bg sm:px-3"
+              className="group grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-4 h-full rounded-[var(--raio-3)] bg-bg p-5 transition-colors duration-[var(--dur-2)] hover:bg-accent-soft sm:p-6"
             >
               <Icon name={s.icone} className="mt-1 text-accent" />
               <span className="flex flex-col gap-2">

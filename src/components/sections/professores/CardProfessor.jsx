@@ -38,7 +38,7 @@ export default function CardProfessor({ professor: x, busca }) {
     }
   };
   return (
-    <li className="grid grid-cols-[88px_minmax(0,1fr)] gap-4 border-t border-line py-5 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-6">
+    <li className="grid grid-cols-[88px_minmax(0,1fr)] gap-4 rounded-[var(--raio-3)] bg-surface p-4 sm:grid-cols-[112px_minmax(0,1fr)] sm:gap-6">
       <img
         src={x.foto}
         alt={`Foto de ${x.nome}`}

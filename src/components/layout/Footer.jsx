@@ -78,7 +78,7 @@ export default function Footer() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href={`mailto:${LINKS.email}`}
-                  className="inline-block py-2 font-mono text-corpo-s text-white underline-offset-4 hover:underline"
+                  className="inline-block py-3 font-mono text-corpo-s text-white underline-offset-4 hover:underline"
                 >
                   {LINKS.email}
                 </a>

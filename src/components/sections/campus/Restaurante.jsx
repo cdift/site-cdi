@@ -16,15 +16,15 @@ export default function Restaurante() {
       titulo="O que tem no bandeco"
       descricao="Cardápio atualizado automaticamente a partir do site da Prefeitura do campus."
     >
-      <div className="flex flex-col gap-6">
-        <ul className="grid gap-x-10 gap-y-6 sm:grid-cols-3">
+      <div className="flex flex-col gap-2">
+        <ul className="grid gap-2 sm:grid-cols-3">
           {REFEICOES.map((r) => {
             const aberto =
               situacaoRefeicao(r.horario, agora).estado === 'servindo';
             return (
               <li
                 key={r.nome}
-                className="flex flex-col gap-1 border-t-2 border-fg pt-4"
+                className="flex flex-col gap-1 rounded-[var(--raio-3)] bg-surface p-5"
               >
                 <span className="flex items-center justify-between gap-2">
                   <span className="font-display font-semibold">{r.nome}</span>
@@ -43,7 +43,7 @@ export default function Restaurante() {
 
         <CardapioRU />
 
-        <dl className="grid gap-6 md:grid-cols-2">
+        <dl className="grid gap-2 md:grid-cols-2">
           {[
             [
               'Fim de semana',
@@ -60,7 +60,7 @@ export default function Restaurante() {
           ].map(([t, texto, href, rot]) => (
             <div
               key={t}
-              className="flex flex-col gap-2 border-t border-line pt-4"
+              className="flex flex-col gap-2 rounded-[var(--raio-3)] bg-surface p-5"
             >
               <dt className="font-display font-semibold">{t}</dt>
               <dd className="flex flex-col gap-2 text-corpo-s text-muted">

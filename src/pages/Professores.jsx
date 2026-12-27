@@ -27,7 +27,7 @@ export default function Professores() {
   return (
     <>
       <CabecalhoPagina
-        tom="papel"
+        tom="azul"
         titulo="Quem dá aula e orienta na FT"
         texto={INTRO_PROF}
       >

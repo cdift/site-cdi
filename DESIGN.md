@@ -1,63 +1,55 @@
-# Direção visual · site todo
+# Direção visual · site todo (versão clara e moderna)
 
-Objetivo: tirar o ar de "template" e usar o que é próprio do CDI (o Pingu, a
-logo, o marinho e o ciano), com cada página e cada seção tendo o seu ritmo.
+Objetivo: manter o visual claro, jovem e amigável da primeira versão, com o
+mesmo design system (azul, ciano, marinho, laranja, Overpass, o Pingu), mas
+sem as marcas de "template". A primeira coisa que se vê é o que o aluno
+procura AGORA, com os dados do dia, e não uma frase de efeito.
 
-## Cor
-- **Marinho** (`--marinho`, corpo do Pingu): cor forte. Hero, aberturas de
-  página (Guia, Campus), Cursos, Oportunidades, fotos dos eventos, rodapé e
-  barra inferior do celular.
-- **Ciano** (`--ciano`): único acento sobre o escuro (siglas, números, ponto
-  ativo da barra). Como fundo inteiro, só em UMA seção por página: "Faça
-  parte" na home e a abertura de Eventos.
-- **Laranja**: só para "agora" (servindo, próximo ônibus, ponto vivo).
-- **Papel / branco / faixa**: fundos claros alternados (`bg-bg`,
-  `bg-surface`, `bg-bg-2`) para dar respiro entre os blocos fortes.
-- Links de texto usam `--accent-hover` (#1f55c4) para passar AA também sobre
-  papel e faixa. Foco visível: ciano sobre marinho, marinho sobre ciano.
+## Cor (tokens de `colors.css`, nada novo)
+- **Papel** (`--bg`) é o fundo da página; **branco** (`--surface`) são as peças.
+- **Azul** (`--accent`) é a ação: botões, item ativo do menu. Links de texto
+  usam `--accent-hover` (#1f55c4) para passar AA também sobre as cores claras.
+- **Azul-claro** e **ciano-claro** (`--accent-soft`, `--sky-soft`) pintam
+  painéis e peças de destaque; **ciano** (`--sky`) é o fundo do Pingu.
+- **Marinho** (`--dark`) em no máximo UMA peça por tela (o Circular, que é
+  "ao vivo", e o rodapé). **Laranja**: só para "agora".
+
+## Forma
+- Peças **chapadas**: cor sólida ou borda de 1px, sem sombra cinza em tudo.
+- Raios: `--raio-3` (1.75rem) nas peças, `--raio-4` (2.25rem) nos painéis de
+  seção, pílula nos botões e no menu.
+- Seções de destaque são **painéis** com margem lateral (`Secao fundo="azul" |
+  "ciano" | "faixa" | "branco" | "escuro"`), não faixas de ponta a ponta. As
+  aberturas de página (`CabecalhoPagina tom=...`) também são painéis.
+- Cabeçalho e barra inferior do celular são pílulas brancas flutuantes; o
+  item ativo é uma pílula azul-clara que desliza (menu) ou aparece (barra).
+- Blocos de tamanhos diferentes (bento) em vez de três cards iguais: hero,
+  "Hoje no campus", números do Sobre, cursos.
 
 ## Tipografia
-- Overpass 800. Títulos de seção em `text-titulo-xl`, aberturas de página em
-  `text-titulo-pagina` (até 5rem), `tracking -0.03em`, linha curta.
-- Overpass Mono para dados (horários, preços, datas, números) e para rótulos
-  em caixa alta só dentro de componentes (`.rotulo`). Nada de rótulo em cima
-  de todo título.
-- Números como cartaz (Sobre) e siglas dos cursos em tamanho grande.
+- Overpass 800, títulos grandes e apertados (`text-titulo-xl`,
+  `text-titulo-pagina`, tracking -0.03em), em caixa normal, sem destacar uma
+  palavra só. Overpass Mono para dados (horário, preço, data, número).
+- Sem rótulo em caixa alta em cima dos títulos.
 
-## Estrutura (e por que)
-- Listas de itens parecidos viram **linhas com filete** (Cursos, Eventos,
-  Serviços, Professores, Membros, Áreas), não grades de cards iguais.
-- Numeração só onde existe sequência. Missão/visão/valores e as áreas do CDI
-  não são sequência, então não levam 01/02/03. O índice do hero é a exceção:
-  é uma ordem de uso (o que mais se procura primeiro).
-- Cards com borda ficam para o que é "objeto": o tíquete do bandeco e o
-  cardápio. Um destaque escuro por área (Circular na home, próxima saída no
-  Campus).
-- Ritmo da home: marinho → papel → branco → marinho → papel → faixa →
-  ciano → papel → marinho (rodapé).
-
-## Identidade
-- A logo do CDI é marca d'água (5%) no hero, nas aberturas de página e no
-  rodapé. O Pingu aparece grande e apoiado na base (hero, Guia, Campus) ou
-  parado sobre a borda (rodapé). Ilustrações genéricas de curso saíram.
+## Conteúdo e imagens
+- O hero mostra Bandeco, Circular, Eventos e Professores com o estado de
+  agora, calculado dos dados do site (nada fixo no texto, nada inventado).
+- Ilustrações genéricas dos cursos saíram: cada curso usa uma pose do Pingu.
+- Fotos reais nas seções de visitas e eventos, paradas.
 
 ## Movimento
-- Um momento por tela: o hero entra linha a linha; abaixo, só o conteúdo
-  principal de cada seção entra ao rolar (`.rev`), sem animar todo título.
-  Tudo termina visível sem JS e com "reduzir movimento".
-- Sem loops que correm sozinhos (faixa de fotos, Pingu correndo, selo
-  giratório). Movimento que responde a ação (abas, acordeão, hover) continua.
-- Só `transform`/`opacity`. Curvas: `--ease-saida` (padrão), `--ease-mola`
-  (o que "pula").
+- Um momento por tela: o hero entra uma vez. Abas, acordeão, hover e a
+  pílula do menu respondem a uma ação. Nada corre ou gira sozinho. Tudo
+  respeita "reduzir movimento" (`cdi-motion.css`, `useEntradas`).
 
 ## Celular
-- Áreas de toque de 44px (abas, filtros, links de texto, rodapé).
-- Barra inferior marinho, 12px, ativo em ciano. Sem rolagem horizontal
-  (conferido de 375px a 1360px).
+- Áreas de toque de 44px (abas, filtros, links, rodapé, menu e lista de setores
+  do mapa). Sem rolagem horizontal de 375px a 1360px.
 - Elementos só do desktop usam `max-lg:!hidden` (a classe `.pg` do Pingu
   define `display` fora das camadas do Tailwind e vence `hidden`).
 
 ## Não usar
-Balões de fala decorativos, selos giratórios, sublinhado desenhado à mão,
-chips flutuantes, faixa de fotos que corre, ilustrações de banco de imagem,
-cards todos iguais empilhados, sombra em tudo.
+Balão de fala decorativo, selo giratório, sublinhado à mão, chips flutuantes,
+faixa de fotos que corre, ilustração de banco de imagem, card com sombra
+cinza em tudo, três cards iguais, painel marinho em todo lugar.

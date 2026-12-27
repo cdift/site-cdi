@@ -13,13 +13,13 @@ export default function Eventos() {
         titulo="O que o CDI organiza"
         texto={TEXTO_EVENTOS}
       >
-        <div className="flex max-w-[40ch] flex-col items-start gap-3 border-t-2 border-dark pt-5">
+        <div className="flex max-w-[44ch] flex-col items-start gap-3 rounded-[var(--raio-3)] bg-surface p-6">
           <p className="titulo text-titulo-3">Tem uma ideia de evento?</p>
-          <p className="text-corpo-s text-dark/85">
+          <p className="text-corpo-s text-muted">
             Palestra, workshop ou visita técnica: mande pelo Instagram ou pelo
             e-mail no rodapé.
           </p>
-          <Botao variante="bloco" href={LINKS.instagram}>
+          <Botao variante="primario" href={LINKS.instagram}>
             Falar no Instagram
           </Botao>
         </div>

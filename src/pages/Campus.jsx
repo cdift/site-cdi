@@ -17,12 +17,14 @@ export default function Campus() {
   return (
     <>
       <CabecalhoPagina
+        tom="ciano"
         titulo="Bandeco, circular e Intercamp"
         base
         texto="O que tem para comer hoje, quando passa o próximo ônibus entre FT, FCA e AABB e como reservar a viagem para Campinas."
       >
         <Pinguim
           pose="correndo"
+          animar={false}
           decorativo
           className="rev-pop ml-auto w-[190px] max-lg:!hidden"
         />

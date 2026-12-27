@@ -25,7 +25,7 @@ export default function ListaProfessores({ busca }) {
           </p>
         </div>
       ) : (
-        <ul className="grid gap-x-12 md:grid-cols-2">
+        <ul className="grid gap-2 md:grid-cols-2">
           {lista.map((x) => (
             <CardProfessor key={x.nome} professor={x} busca={busca} />
           ))}

@@ -11,11 +11,11 @@ export default function Oportunidades() {
       fundo="escuro"
       titulo="Intercâmbio e iniciação científica"
     >
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_220px] lg:gap-12">
+      <div className="grid gap-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_220px]">
         {OPORTUNIDADES.map((o) => (
           <div
             key={o.titulo}
-            className="flex flex-col gap-4 border-t-2 border-sky pt-6"
+            className="flex flex-col gap-4 rounded-[var(--raio-3)] bg-dark-2 p-6 sm:p-8"
           >
             <h3 className="titulo text-titulo-2 text-white">{o.titulo}</h3>
             <p className="text-on-dark/80">{o.texto}</p>
