@@ -19,8 +19,8 @@ export default function MapaInterativo() {
   });
 
   return (
-    <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
-      <div className="relative overflow-hidden card lg:sticky lg:top-24">
+    <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-start lg:gap-8">
+      <div className="card sticky top-[calc(var(--topo,0px)+64px)] z-10 overflow-hidden lg:top-24">
         <img
           src={IMAGENS.mapaCampus}
           alt="Mapa aéreo do campus da FT com os setores numerados de 1 a 21"
@@ -40,7 +40,7 @@ export default function MapaInterativo() {
               aria-pressed={fixo === k}
               aria-label={`${k + 1}: ${setor}`}
               style={{ left: `${x}%`, top: `${y}%` }}
-              className={`absolute aspect-square -translate-x-1/2 -translate-y-1/2 rounded-full ${on ? 'animate__animated animate__zoomIn animate__faster z-10 w-[6.5%] bg-white/30 ring-[3px] ring-alert' : 'w-[4.2%] hover:ring-2 hover:ring-white'}`}
+              className={`absolute aspect-square -translate-x-1/2 -translate-y-1/2 rounded-full after:absolute after:-inset-[5px] after:content-[''] ${on ? 'animate__animated animate__zoomIn animate__faster z-10 w-[6.5%] bg-white/30 ring-[3px] ring-alert' : 'w-[4.2%] hover:ring-2 hover:ring-white'}`}
               {...eventos(k)}
             />
           );
@@ -74,7 +74,7 @@ export default function MapaInterativo() {
                   id={`setor-${k + 1}`}
                   type="button"
                   aria-pressed={fixo === k}
-                  className={`flex w-full items-center gap-3 rounded-lg px-2 py-2.5 text-left ${on ? 'bg-accent-soft text-fg' : 'text-muted hover:text-fg'}`}
+                  className={`flex w-full items-center gap-3 rounded-lg px-2 py-2.5 text-left max-lg:scroll-mt-[260px] ${on ? 'bg-accent-soft text-fg' : 'text-muted hover:text-fg'}`}
                   {...eventos(k)}
                 >
                   <span

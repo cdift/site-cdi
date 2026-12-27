@@ -12,6 +12,19 @@
     scroll-behavior: smooth;
     scroll-padding-top: 88px; /* âncoras não ficam embaixo do cabeçalho */
   }
+  html[data-cabecalho] {
+    --topo: 72px;
+  }
+  /* No celular o cabeçalho e o índice da página ficam os dois no topo, e a
+     barra de atalhos embaixo: o foco do teclado não pode parar atrás deles. */
+  @media (max-width: 767px) {
+    html {
+      scroll-padding-bottom: 96px;
+    }
+    html:has([data-sumario]) {
+      scroll-padding-top: 144px;
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
@@ -76,9 +89,43 @@
     font-feature-settings: 'liga';
     font-variation-settings: 'wght' 400;
   }
-  .gutter {
-    padding-left: max(20px, env(safe-area-inset-left, 0px));
-    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  /* Uma só margem esquerda no site: o texto das seções soltas (.coluna) e o
+     de dentro dos painéis (.miolo, que já tem a margem do painel por fora)
+     começam na mesma linha: 28px no celular, 56px no tablet, 80px no desktop. */
+  .coluna,
+  .miolo {
+    width: 100%;
+    margin-inline: auto;
+  }
+  .coluna {
+    max-width: 1360px;
+    padding-left: max(28px, env(safe-area-inset-left, 0px));
+    padding-right: max(28px, env(safe-area-inset-right, 0px));
+  }
+  .miolo {
+    max-width: 1328px;
+    padding-inline: 20px;
+  }
+  @media (min-width: 640px) {
+    .coluna {
+      padding-inline: 56px;
+    }
+    .miolo {
+      padding-inline: 40px;
+    }
+  }
+  @media (min-width: 1024px) {
+    .coluna {
+      padding-inline: 80px;
+    }
+    .miolo {
+      padding-inline: 64px;
+    }
+  }
+  /* Contorno fino nas fotos, para a borda não se perder no fundo claro. */
+  .foto {
+    outline: 1px solid rgb(0 0 0 / 0.1);
+    outline-offset: -1px;
   }
   /* Títulos: Overpass pesada e um pouco fechada (ver typography.css). */
   .titulo {

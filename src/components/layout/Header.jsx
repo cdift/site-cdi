@@ -99,9 +99,16 @@ function MenuDesktop({ pathname }) {
 export default function Header() {
   const [aberto, setAberto] = useState(false);
   const { pathname } = useLocation();
-  const escondido = useEscondeAoRolar(aberto);
+  // Com o foco do teclado dentro, o cabeçalho não se esconde.
+  const [focado, setFocado] = useState(false);
+  const escondido = useEscondeAoRolar(aberto || focado);
   const fechar = () => setAberto(false);
   const cabecalho = useRef(null);
+  // Diz ao CSS quanto o cabeçalho ocupa, para o índice da página não ficar
+  // escondido atrás dele (--topo, ver index.css).
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-cabecalho', !escondido);
+  }, [escondido]);
   useGSAP(
     () => {
       gsap.to(cabecalho.current, {
@@ -119,12 +126,17 @@ export default function Header() {
   };
 
   return (
-    <header ref={cabecalho} className="sticky top-0 z-30 px-2 pt-2 sm:px-4">
+    <header
+      ref={cabecalho}
+      onFocus={(e) => setFocado(e.target.matches(':focus-visible'))}
+      onBlur={() => setFocado(false)}
+      className="sticky top-0 z-30 px-2 pt-2 sm:px-4"
+    >
       <div
-        className={`mx-auto max-w-page border border-line bg-surface ${aberto ? 'rounded-[1.75rem]' : 'rounded-[2rem]'}`}
+        className={`mx-auto max-w-[1400px] border border-line bg-surface ${aberto ? 'rounded-[1.75rem]' : 'rounded-[2rem]'}`}
       >
-        <div className="flex h-16 items-center justify-between gap-6 pr-3 pl-5">
-          <Link to="/" className="flex shrink-0 items-center gap-3">
+        <div className="flex h-16 items-center justify-between gap-6 pr-3 pl-5 sm:pl-10 lg:pl-16">
+          <Link to="/" className="flex min-h-11 shrink-0 items-center gap-3">
             <img
               src={IMAGENS.logoAzul}
               alt="CDI"
