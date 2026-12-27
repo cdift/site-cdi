@@ -8,13 +8,18 @@ import { LINKS } from '../data/links.js';
 export default function Eventos() {
   return (
     <>
-      <CabecalhoPagina titulo="O que o CDI organiza" texto={TEXTO_EVENTOS}>
-        <div className="flex flex-col gap-3 rounded-2xl border border-line bg-bg p-5">
+      <CabecalhoPagina
+        tom="ciano"
+        titulo="O que o CDI organiza"
+        texto={TEXTO_EVENTOS}
+      >
+        <div className="flex max-w-[44ch] flex-col items-start gap-3 rounded-[var(--raio-3)] bg-surface p-6">
+          <p className="titulo text-titulo-3">Tem uma ideia de evento?</p>
           <p className="text-corpo-s text-muted">
-            Quer propor um evento, palestra ou visita técnica? Mande a ideia
-            pelo Instagram ou pelo e-mail no rodapé.
+            Palestra, workshop ou visita técnica: mande pelo Instagram ou pelo
+            e-mail no rodapé.
           </p>
-          <Botao variante="link" href={LINKS.instagram} className="self-start">
+          <Botao variante="primario" href={LINKS.instagram}>
             Falar no Instagram
           </Botao>
         </div>

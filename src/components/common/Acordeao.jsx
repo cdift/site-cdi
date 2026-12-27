@@ -30,11 +30,14 @@ export default function Acordeao({ itens, id = 'acordeao', inicial = -1 }) {
   );
 
   return (
-    <ul ref={raiz} className="divide-y divide-line border-y border-line">
+    <ul ref={raiz} className="flex flex-col gap-2">
       {itens.map((item, k) => {
         const on = aberto === k;
         return (
-          <li key={item.titulo}>
+          <li
+            key={item.titulo}
+            className="rounded-[var(--raio-3)] bg-surface px-5 sm:px-7"
+          >
             <h3>
               <button
                 id={`${id}-${k}`}

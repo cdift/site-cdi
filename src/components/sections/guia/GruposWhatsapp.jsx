@@ -6,12 +6,12 @@ import { WHATS } from '../../../data/guia.js';
 export default function GruposWhatsapp() {
   const estilos = ['bg-dark text-on-dark', 'bg-sky text-fg'];
   return (
-    <Secao id="grupos" fundo="faixa" titulo="Grupos do CDI">
+    <Secao id="grupos" titulo="Grupos do CDI">
       <ul className="grid gap-4 md:grid-cols-2">
         {WHATS.map((w, k) => (
           <li
             key={w.botao}
-            className={`flex flex-col gap-5 rounded-2xl p-7 sm:p-9 ${estilos[k]}`}
+            className={`flex flex-col gap-5 rounded-[var(--raio-3)] p-7 sm:p-10 ${estilos[k]}`}
           >
             <h3 className="titulo text-titulo-1">
               {w.titulo[0]} {w.titulo[1]}

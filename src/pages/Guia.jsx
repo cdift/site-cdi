@@ -21,13 +21,16 @@ export default function Guia() {
   return (
     <>
       <CabecalhoPagina
+        tom="azul"
         titulo="Chegou na FT? Comece por aqui."
+        base
         texto="Onde ficam as salas, quais sistemas você vai usar, como funcionam as horas complementares e as perguntas que todo calouro faz no primeiro mês."
       >
         <Pinguim
           pose="lendo"
+          animar={false}
           decorativo
-          className="rev-pop ml-auto hidden w-full max-w-[220px] lg:block"
+          className="rev-pop ml-auto w-full max-w-[230px] max-lg:!hidden"
         />
       </CabecalhoPagina>
       <Sumario itens={SUMARIO} />

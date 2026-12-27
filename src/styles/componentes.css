@@ -21,10 +21,17 @@
     font-family: var(--font-display);
     font-weight: 700;
     font-size: var(--text-corpo-s);
-    transition: background-color 0.3s;
+    transition:
+      background-color 0.3s,
+      scale var(--dur-1) var(--ease-saida);
   }
-  .btn-principal:hover {
-    background: var(--accent-hover);
+  .btn-principal:active {
+    scale: 0.96;
+  }
+  @media (hover: hover) {
+    .btn-principal:hover {
+      background: var(--accent-hover);
+    }
   }
   .btn-principal .btn-texto {
     transform: translateX(13px);
@@ -48,8 +55,10 @@
     background: var(--surface);
     color: var(--fg);
   }
-  .btn-principal.btn-claro:hover {
-    background: var(--sky-soft);
+  @media (hover: hover) {
+    .btn-principal.btn-claro:hover {
+      background: var(--sky-soft);
+    }
   }
 
   /* ── Botão de contorno ────────────────────────────────────────────
@@ -71,9 +80,11 @@
     box-shadow: inset 0 0 0 0 var(--fg);
     transition: ease-out 0.4s;
   }
-  .btn-contorno:hover {
-    color: var(--surface);
-    box-shadow: inset 0 -100px 0 0 var(--fg);
+  @media (hover: hover) {
+    .btn-contorno:hover {
+      color: var(--surface);
+      box-shadow: inset 0 -100px 0 0 var(--fg);
+    }
   }
   .btn-contorno:active {
     transform: scale(0.96);
@@ -86,7 +97,9 @@
     display: inline-flex;
     align-items: center;
     gap: 2px;
-    color: var(--accent);
+    color: var(
+      --accent-hover
+    ); /* #1f55c4: passa AA também sobre papel e faixa */
     font-family: var(--font-display);
     font-weight: 700;
     font-size: var(--text-corpo-s);
@@ -127,14 +140,16 @@
   }
 
   /* ── Card ─────────────────────────────────────────────────────────
-     Uiverse.io by Sujitkavaiya · Cards/Sujitkavaiya_mighty-pig-81.html
-     Fundo branco, sombra leve e borda que fica azul no hover. */
+     Peça chapada: fundo branco, borda fina e cantos grandes, sem sombra
+     (a versão com sombra cinza em tudo era a cara de template). Quando
+     "interativo", a borda fica azul no hover. */
   .card {
     background: var(--surface);
-    border-radius: 1rem;
-    box-shadow: 0.3em 0.3em 0.7em #00000012;
-    border: 0.15em solid var(--line);
-    transition: border 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: var(--raio-3);
+    border: 1px solid var(--line);
+    transition:
+      border-color var(--dur-2) var(--ease-saida),
+      background-color var(--dur-2) var(--ease-saida);
   }
   .card.card-interativo:hover,
   .card.card-interativo:focus-visible {
@@ -164,8 +179,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-height: 36px;
-    padding: 0 16px;
+    min-height: 44px;
+    padding: 0 18px;
     font-family: var(--font-display);
     font-size: var(--text-corpo-s);
     font-weight: 600;
@@ -188,36 +203,46 @@
   }
 
   /* ── Filtro (escolha entre opções que quebram linha) ──────────────
-     Uiverse.io by Yaya12085 · Radio-buttons/Yaya12085_rude-mouse-79.html
-     Caixa cinza; a opção escolhida fica branca e em negrito. */
+     Base: Uiverse.io by Yaya12085 · Radio-buttons/Yaya12085_rude-mouse-79.html
+     Aqui em pílulas soltas, como o menu; a escolhida fica azul-clara. */
   .filtro {
     display: flex;
     flex-wrap: wrap;
-    gap: 2px;
-    border-radius: 0.6rem;
-    background-color: var(--bg-2);
-    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
-    padding: 0.25rem;
+    gap: 6px;
     font-size: var(--text-corpo-s);
   }
   .filtro .opcao {
-    flex: 1 1 auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 0.5rem;
-    padding: 0.45rem 0.8rem;
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background-color: var(--surface);
     color: var(--muted);
-    transition: all 0.15s ease-in-out;
+    white-space: nowrap;
+    transition:
+      color var(--dur-1) var(--ease-saida),
+      background-color var(--dur-1) var(--ease-saida),
+      border-color var(--dur-1) var(--ease-saida),
+      scale var(--dur-1) var(--ease-saida);
   }
-  .filtro .opcao:hover {
-    color: var(--fg);
+  .filtro .opcao:active {
+    scale: 0.96;
+  }
+  @media (hover: hover) {
+    .filtro .opcao:hover {
+      color: var(--fg);
+      border-color: var(--line-strong);
+    }
   }
   .filtro .opcao[aria-pressed='true'],
   .filtro .opcao[aria-current] {
-    background-color: var(--surface);
-    color: var(--fg);
-    font-weight: 600;
+    border-color: transparent;
+    background-color: var(--accent-soft);
+    color: var(--accent-hover);
+    font-weight: 700;
   }
 
   /* ── Campo de busca ───────────────────────────────────────────────

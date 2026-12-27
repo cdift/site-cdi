@@ -21,11 +21,10 @@
     display: inline-flex;
     align-items: center;
     gap: 0.6rem;
-    font-family: var(--font-mono);
-    font-size: var(--text-rotulo, 0.75rem);
+    font-family: var(--font-display);
+    font-size: var(--text-legenda);
+    font-weight: 600;
     line-height: 1.3;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--muted);
   }
   .rotulo.agora {
@@ -55,10 +54,12 @@
       box-shadow var(--dur-1) var(--ease-saida),
       background-color var(--dur-1) var(--ease-saida);
   }
-  .btn-bloco:hover {
-    transform: translate(3px, 3px);
-    box-shadow: var(--sombra-bloco-hover);
-    background: var(--accent-hover);
+  @media (hover: hover) {
+    .btn-bloco:hover {
+      transform: translate(3px, 3px);
+      box-shadow: var(--sombra-bloco-hover);
+      background: var(--accent-hover);
+    }
   }
   .btn-bloco:active {
     transform: translate(4px, 4px);
@@ -70,9 +71,11 @@
     box-shadow: 4px 4px 0 var(--sky);
     border-color: var(--surface);
   }
-  .btn-bloco.claro:hover {
-    background: var(--sky-soft);
-    box-shadow: 1px 1px 0 var(--sky);
+  @media (hover: hover) {
+    .btn-bloco.claro:hover {
+      background: var(--sky-soft);
+      box-shadow: 1px 1px 0 var(--sky);
+    }
   }
 
   /* ── Selos (chips de estado) ───────────────────────────────────────
@@ -128,85 +131,6 @@
     box-shadow: var(--sombra-bloco);
   }
 
-  /* ── Balão de fala do pinguim ──────────────────────────────────────
-     [SAN] balões flutuantes sobre as fotos do herói; [CDI] com o Pingu.
-     O rabinho aponta para baixo-esquerda; .dir espelha. */
-  .balao {
-    position: relative;
-    display: inline-block;
-    max-width: 22ch;
-    padding: 0.7rem 1rem;
-    border: 2px solid var(--dark);
-    border-radius: 1.1rem 1.1rem 1.1rem 0.3rem;
-    background: var(--surface);
-    color: var(--fg);
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: var(--text-corpo-s, 0.9375rem);
-    line-height: 1.25;
-    box-shadow: 3px 3px 0 var(--dark);
-  }
-  .balao::after {
-    content: '';
-    position: absolute;
-    left: 22px;
-    bottom: -9px;
-    width: 14px;
-    height: 14px;
-    background: inherit;
-    border-right: 2px solid var(--dark);
-    border-bottom: 2px solid var(--dark);
-    transform: rotate(45deg) skew(10deg, 10deg);
-  }
-  .balao.dir {
-    border-radius: 1.1rem 1.1rem 0.3rem 1.1rem;
-  }
-  .balao.dir::after {
-    left: auto;
-    right: 22px;
-  }
-  .balao.faisca {
-    background: var(--faisca);
-  }
-
-  /* ── Selo giratório ────────────────────────────────────────────────
-     [SAN] "SCROLL DOWN" circular que gira em volta de uma seta.
-     Estrutura: <a class="selo-giratorio"><svg class="girar-lento">texto em
-     círculo</svg><span class="seta">↓</span></a> */
-  .selo-giratorio {
-    position: relative;
-    display: grid;
-    place-items: center;
-    width: 112px;
-    height: 112px;
-    border-radius: 50%;
-    background: var(--dark);
-    color: var(--on-dark);
-    transition: transform var(--dur-2) var(--ease-mola);
-  }
-  .selo-giratorio:hover {
-    transform: scale(1.06);
-  }
-  .selo-giratorio svg.girar-lento {
-    position: absolute;
-    inset: 6px;
-    width: calc(100% - 12px);
-    height: calc(100% - 12px);
-    fill: currentColor;
-    font-family: var(--font-mono);
-    font-size: 10.5px;
-    letter-spacing: 0.2em;
-  }
-  .selo-giratorio .seta {
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: var(--sky);
-    color: var(--dark);
-  }
-
   /* ── Tabela de dados ───────────────────────────────────────────────
      [SAN] tabela comparativa; [SIU] números em mono.
      Primeira coluna fixa no celular; zebra só em hover. */
@@ -226,14 +150,15 @@
     text-align: left;
     border-bottom: 1px solid var(--line);
   }
+  .tabela-dados thead td {
+    background: var(--bg-2);
+  }
   .tabela-dados thead th {
     background: var(--bg-2);
-    font-family: var(--font-mono);
-    font-size: var(--text-rotulo, 0.75rem);
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: var(--text-legenda);
+    font-weight: 700;
+    color: var(--fg);
   }
   .tabela-dados tbody th {
     font-weight: 600;
@@ -250,8 +175,17 @@
   .tabela-dados tbody tr {
     transition: background-color var(--dur-1) var(--ease-saida);
   }
-  .tabela-dados tbody tr:hover {
-    background: var(--accent-soft);
+  @media (hover: hover) {
+    .tabela-dados tbody tr:hover {
+      background: var(--accent-soft);
+    }
+  }
+  @media (max-width: 639px) {
+    .tabela-dados th,
+    .tabela-dados td {
+      padding: 0.7rem 0.45rem;
+      font-size: var(--text-legenda);
+    }
   }
   /* ◎ ○ △ (Sanwa): avaliação rápida em tabelas de "qual combina" */
   .marca {
@@ -296,14 +230,16 @@
      abaixo de 768px; o cabeçalho deixa de esconder ao rolar nessa largura. */
   .barra-inferior {
     position: fixed;
-    inset: auto 0 0 0;
+    inset: auto 10px calc(10px + env(safe-area-inset-bottom, 0px)) 10px;
     z-index: 40;
     display: none;
     grid-template-columns: repeat(5, 1fr);
+    gap: 2px;
+    padding: 6px;
     background: var(--surface);
-    border-top: 1px solid var(--line-strong);
-    padding-bottom: env(safe-area-inset-bottom, 0);
-    box-shadow: 0 -8px 24px -16px rgba(18, 22, 51, 0.35);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--raio-pilula);
+    box-shadow: 0 10px 30px -12px rgba(18, 22, 51, 0.35);
   }
   .barra-inferior a,
   .barra-inferior button {
@@ -312,27 +248,26 @@
     align-items: center;
     justify-content: center;
     gap: 2px;
-    min-height: 58px;
+    min-height: 54px;
+    border-radius: var(--raio-pilula);
     font-family: var(--font-display);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--muted);
-    border-right: 1px solid var(--line);
-    transition: color var(--dur-1) var(--ease-saida);
-  }
-  .barra-inferior > :last-child {
-    border-right: 0;
+    transition:
+      color var(--dur-1) var(--ease-saida),
+      background-color var(--dur-1) var(--ease-saida);
   }
   .barra-inferior [aria-current='page'] {
-    color: var(--accent);
-    box-shadow: inset 0 3px 0 var(--accent);
+    color: var(--accent-hover);
+    background: var(--accent-soft);
   }
   @media (max-width: 767px) {
     .barra-inferior {
       display: grid;
     }
     body {
-      padding-bottom: 64px;
+      padding-bottom: 88px;
     }
   }
 
@@ -371,7 +306,7 @@
   }
   @media (max-width: 767px) {
     .toast {
-      bottom: 5rem;
+      bottom: 6.5rem;
     }
   }
 
@@ -400,75 +335,13 @@
     font-size: var(--text-corpo-s);
   }
 
-  /* ── Chips flutuantes (herói) ─────────────────────────────────────
-     [SAN] rótulos soltos em volta da imagem principal. */
-  .chip-flutuante {
-    position: absolute;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 0.9rem;
-    border-radius: var(--raio-pilula);
-    background: var(--surface);
-    border: 2px solid var(--dark);
-    box-shadow: 3px 3px 0 var(--dark);
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: var(--text-corpo-s, 0.9375rem);
-    white-space: nowrap;
-  }
-
-  /* ── Sublinhado à mão ─────────────────────────────────────────────
-     [SAN] traço ondulado sob a palavra de destaque; vem de um <svg> com
-     pathLength="1" e a classe .desenhar (ver cdi-motion.css). */
-  .destaque-mao {
-    position: relative;
-    display: inline-block;
-    color: var(--accent);
-  }
-  .destaque-mao > svg {
-    position: absolute;
-    left: -2%;
-    bottom: -0.3em;
-    width: 104%;
-    height: auto;
-    overflow: visible;
-    fill: none;
-    stroke: var(--alert);
-    stroke-width: 4;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    pointer-events: none;
-  }
-
-  /* ── Faixa de fotos que roda ──────────────────────────────────────
-     [SAN] home_3types--loop_slide (Splide AutoScroll). Fotos em cartões com
-     leve inclinação alternada. Usa .letreiro (cdi-motion.css). */
-  .fotos-roda .letreiro-faixa {
-    --letreiro-gap: 1rem;
-    --letreiro-dur: 60s;
-  }
-  .fotos-roda figure {
-    flex: 0 0 auto;
-    width: clamp(220px, 26vw, 320px);
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    border-radius: var(--raio-3);
-    border: 2px solid var(--dark);
-    transition: transform var(--dur-2) var(--ease-mola);
-  }
-  .fotos-roda figure:nth-child(odd) {
-    transform: rotate(-1.6deg);
-  }
-  .fotos-roda figure:nth-child(even) {
-    transform: rotate(1.4deg) translateY(10px);
-  }
-  .fotos-roda figure:hover {
-    transform: rotate(0) scale(1.03);
-  }
-  .fotos-roda img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  /* ── Área de toque ────────────────────────────────────────────────
+     No celular, links de texto e botões pequenos têm pelo menos 44px de
+     altura (WCAG 2.5.5), sem mudar o tamanho da letra. */
+  @media (pointer: coarse), (max-width: 767px) {
+    .link-seta {
+      min-height: 44px;
+      align-items: center;
+    }
   }
 }

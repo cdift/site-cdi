@@ -78,7 +78,7 @@ function MenuDesktop({ pathname }) {
             <Link
               to={item.to}
               aria-current={ativo ? 'page' : undefined}
-              className={`block rounded-lg px-3 py-2 font-display text-corpo-s font-medium ${ativo ? 'text-fg' : 'text-muted hover:text-fg'}`}
+              className={`relative z-10 block rounded-full px-4 py-2.5 font-display text-corpo-s font-medium ${ativo ? 'text-accent-hover' : 'text-muted hover:text-fg'}`}
             >
               {item.label}
             </Link>
@@ -88,7 +88,7 @@ function MenuDesktop({ pathname }) {
       <span
         ref={barra}
         aria-hidden="true"
-        className="invisible absolute -bottom-[15px] left-0 h-0.5 w-0 rounded-full bg-accent"
+        className="invisible absolute inset-y-0 left-0 w-0 rounded-full bg-accent-soft"
       />
     </ul>
   );
@@ -99,13 +99,20 @@ function MenuDesktop({ pathname }) {
 export default function Header() {
   const [aberto, setAberto] = useState(false);
   const { pathname } = useLocation();
-  const escondido = useEscondeAoRolar(aberto);
+  // Com o foco do teclado dentro, o cabeçalho não se esconde.
+  const [focado, setFocado] = useState(false);
+  const escondido = useEscondeAoRolar(aberto || focado);
   const fechar = () => setAberto(false);
   const cabecalho = useRef(null);
+  // Diz ao CSS quanto o cabeçalho ocupa, para o índice da página não ficar
+  // escondido atrás dele (--topo, ver index.css).
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-cabecalho', !escondido);
+  }, [escondido]);
   useGSAP(
     () => {
       gsap.to(cabecalho.current, {
-        yPercent: escondido ? -100 : 0,
+        yPercent: escondido ? -150 : 0,
         duration: semMovimento() ? 0 : 0.25,
         ease: 'power2.out',
       });
@@ -121,86 +128,92 @@ export default function Header() {
   return (
     <header
       ref={cabecalho}
-      className="sticky top-0 z-30 border-b border-line bg-surface"
+      onFocus={(e) => setFocado(e.target.matches(':focus-visible'))}
+      onBlur={() => setFocado(false)}
+      className="sticky top-0 z-30 px-2 pt-2 sm:px-4"
     >
-      <div className="gutter mx-auto flex h-[72px] max-w-page items-center justify-between gap-6">
-        <Link to="/" className="flex shrink-0 items-center gap-3">
-          <img
-            src={IMAGENS.logoAzul}
-            alt="CDI"
-            className="h-[40px] w-[60px] object-contain"
-          />
-          <span className="hidden font-display text-legenda leading-tight text-muted xl:block">
-            Centro Acadêmico
-            <br />
-            de Informática · FT
-          </span>
-        </Link>
-
-        <nav aria-label="Principal" className="hidden lg:block">
-          <MenuDesktop pathname={pathname} />
-        </nav>
-
-        <div className="flex items-center gap-2">
-          <a
-            href={`#${CONTATO.ancora}`}
-            onClick={contato}
-            className="hidden h-10 items-center rounded-full border border-line-strong px-4 font-display text-corpo-s font-semibold transition-colors hover:border-fg sm:inline-flex"
-          >
-            Contato
-          </a>
-          <button
-            id="menu-toggle"
-            type="button"
-            onClick={() => setAberto(!aberto)}
-            aria-expanded={aberto}
-            aria-controls="menu-mobile"
-            aria-label={aberto ? 'Fechar menu' : 'Abrir menu'}
-            className="grid size-10 place-items-center rounded-full border border-line-strong lg:hidden"
-          >
-            <Icon name={aberto ? 'close' : 'menu'} />
-          </button>
-        </div>
-      </div>
-
-      <nav
-        id="menu-mobile"
-        aria-label="Principal (celular)"
-        hidden={!aberto}
-        className="border-t border-line bg-surface lg:hidden"
+      <div
+        className={`mx-auto max-w-[1400px] border border-line bg-surface ${aberto ? 'rounded-[1.75rem]' : 'rounded-[2rem]'}`}
       >
-        <ul className="gutter mx-auto flex max-w-page flex-col py-3">
-          {PAGINAS.map((item) => {
-            const ativo = item.to === pathname;
-            return (
-              <li key={item.to}>
-                <Link
-                  to={item.to}
-                  onClick={fechar}
-                  aria-current={ativo ? 'page' : undefined}
-                  className={`flex items-center gap-3 rounded-lg px-2 py-3 font-display text-corpo-lg font-medium ${ativo ? 'text-accent' : 'text-fg'}`}
-                >
-                  <Icon
-                    name={item.icon}
-                    className={ativo ? 'text-accent' : 'text-muted'}
-                  />
-                  {item.label}
-                </Link>
-              </li>
-            );
-          })}
-          <li>
+        <div className="flex h-16 items-center justify-between gap-6 pr-3 pl-5 sm:pl-10 lg:pl-16">
+          <Link to="/" className="flex min-h-11 shrink-0 items-center gap-3">
+            <img
+              src={IMAGENS.logoAzul}
+              alt="CDI"
+              className="h-[40px] w-[60px] object-contain"
+            />
+            <span className="hidden font-display text-legenda leading-tight text-muted xl:block">
+              Centro Acadêmico
+              <br />
+              de Informática · FT
+            </span>
+          </Link>
+
+          <nav aria-label="Principal" className="hidden lg:block">
+            <MenuDesktop pathname={pathname} />
+          </nav>
+
+          <div className="flex items-center gap-2">
             <a
               href={`#${CONTATO.ancora}`}
               onClick={contato}
-              className="flex items-center gap-3 rounded-lg px-2 py-3 font-display text-corpo-lg font-medium"
+              className="hidden h-11 items-center rounded-full bg-fg px-5 font-display text-corpo-s font-semibold text-white transition-colors hover:bg-accent sm:inline-flex"
             >
-              <Icon name={CONTATO.icon} className="text-muted" />
-              {CONTATO.label}
+              Contato
             </a>
-          </li>
-        </ul>
-      </nav>
+            <button
+              id="menu-toggle"
+              type="button"
+              onClick={() => setAberto(!aberto)}
+              aria-expanded={aberto}
+              aria-controls="menu-mobile"
+              aria-label={aberto ? 'Fechar menu' : 'Abrir menu'}
+              className="grid size-11 place-items-center rounded-full bg-bg-2 lg:hidden"
+            >
+              <Icon name={aberto ? 'close' : 'menu'} />
+            </button>
+          </div>
+        </div>
+
+        <nav
+          id="menu-mobile"
+          aria-label="Principal (celular)"
+          hidden={!aberto}
+          className="border-t border-line lg:hidden"
+        >
+          <ul className="flex flex-col px-4 py-3">
+            {PAGINAS.map((item) => {
+              const ativo = item.to === pathname;
+              return (
+                <li key={item.to}>
+                  <Link
+                    to={item.to}
+                    onClick={fechar}
+                    aria-current={ativo ? 'page' : undefined}
+                    className={`flex items-center gap-3 rounded-lg px-2 py-3 font-display text-corpo-lg font-medium ${ativo ? 'text-accent' : 'text-fg'}`}
+                  >
+                    <Icon
+                      name={item.icon}
+                      className={ativo ? 'text-accent' : 'text-muted'}
+                    />
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
+            <li>
+              <a
+                href={`#${CONTATO.ancora}`}
+                onClick={contato}
+                className="flex items-center gap-3 rounded-lg px-2 py-3 font-display text-corpo-lg font-medium"
+              >
+                <Icon name={CONTATO.icon} className="text-muted" />
+                {CONTATO.label}
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
   );
 }

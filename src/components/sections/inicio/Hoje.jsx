@@ -53,8 +53,8 @@ function Tiquete({ agora, cardapio }) {
   return (
     <Link
       to="/campus#cardapio"
-      className="card card-interativo rev group flex flex-col overflow-hidden"
-      style={{ '--i': 0, '--furo': 'var(--bg)' }}
+      className="card card-interativo group flex flex-col overflow-hidden"
+      style={{ '--furo': 'var(--bg)' }}
     >
       <div className="flex flex-col gap-2.5 p-6">
         <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -72,7 +72,7 @@ function Tiquete({ agora, cardapio }) {
             : 'O restaurante do Campus I não abre neste horário.'}
         </p>
       </div>
-      <div className="picote" aria-hidden="true" />
+      <div className="picote mt-auto" aria-hidden="true" />
       <div className="flex items-end justify-between gap-3 px-6 pt-6 pb-3">
         <div>
           <span className="rotulo">Opção vegana</span>
@@ -105,41 +105,43 @@ function CardCircular({ agora, viagens }) {
   return (
     <Link
       to="/campus#circular"
-      className="card card-interativo rev group flex flex-col gap-4 p-6"
-      style={{ '--i': 1 }}
+      className="group flex flex-col gap-5 rounded-[var(--raio-3)] bg-dark p-6 text-on-dark transition-colors duration-[var(--dur-2)] hover:bg-dark-2 sm:p-8"
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <span className="rotulo">Circular Unicamp</span>
+        <span className="rotulo !text-on-dark/70">Circular Unicamp</span>
         <Selo tipo="info">Saída da FT</Selo>
       </div>
       {p.viagem ? (
         <>
-          <p className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1">
-            <span className="numero-grande !text-[clamp(2.6rem,2rem+2vw,3.6rem)]">
+          <p className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <span className="font-mono text-[clamp(3rem,2rem+3vw,4.6rem)] leading-none font-medium tracking-[-0.03em] text-sky tabular-nums">
               {p.viagem.ft}
             </span>
-            <span className="text-muted">
-              <b className="text-fg">{formataEspera(p.espera)}</b> · ônibus{' '}
+            <span className="text-on-dark/80">
+              <b className="text-white">{formataEspera(p.espera)}</b> · ônibus{' '}
               {p.viagem.onibus}
             </span>
           </p>
           <div
-            className="trilho"
+            className="trilho !bg-white/15"
             style={{ '--p': `${Math.round(progresso * 100)}%` }}
             aria-hidden="true"
           >
-            <span />
+            <span className="!bg-sky" />
           </div>
         </>
       ) : (
-        <p className="titulo text-titulo-3">
+        <p className="titulo text-titulo-3 text-white">
           {p.semServico
             ? 'Não circula aos fins de semana.'
             : `Sem mais saídas da FT hoje. Primeira amanhã às ${viagens[0]?.ft ?? '06:40'}.`}
         </p>
       )}
-      <PassagensCircular agora={agora} viagens={viagens} semSaida />
-      <Rodape>Todos os horários</Rodape>
+      <PassagensCircular agora={agora} viagens={viagens} escuro semSaida />
+      <span className="link-seta mt-auto !text-white">
+        <span className="link-texto">Todos os horários</span>
+        <SetaLonga />
+      </span>
     </Link>
   );
 }
@@ -150,26 +152,29 @@ function ProximoEvento() {
   const ev = eventos[0];
   if (!ev)
     return (
-      <div
-        className="estado-vazio rev h-full justify-center"
-        style={{ '--i': 2 }}
-      >
-        <Pinguim pose="dormindo" largura={190} decorativo />
-        <h3>Nenhum evento marcado</h3>
-        <p>
-          Quando o CDI marcar integração, palestra ou workshop, aparece aqui com
-          local e link de inscrição.
-        </p>
-        <Botao variante="link" to="/#faca-parte">
-          Quero ajudar a organizar
-        </Botao>
+      <div className="flex flex-col items-start justify-between gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 sm:p-8">
+        <Pinguim
+          pose="dormindo"
+          largura={150}
+          decorativo
+          className="shrink-0"
+        />
+        <div className="flex flex-col items-start gap-2">
+          <h3 className="titulo text-titulo-3">Nenhum evento marcado</h3>
+          <p className="text-corpo-s text-muted">
+            Quando o CDI marcar integração, palestra ou workshop, aparece aqui
+            com local e link de inscrição.
+          </p>
+          <Botao variante="link" to="/#faca-parte">
+            Quero ajudar a organizar
+          </Botao>
+        </div>
       </div>
     );
   return (
     <Link
       to="/eventos"
-      className="card card-interativo rev group flex flex-col gap-4 p-6"
-      style={{ '--i': 2 }}
+      className="group flex flex-col gap-4 rounded-[var(--raio-3)] bg-sky-soft p-6 transition-colors duration-[var(--dur-2)] hover:bg-surface sm:p-8"
     >
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <span className="rotulo">Próximo evento</span>
@@ -193,36 +198,36 @@ export default function Hoje() {
 
   return (
     <section id="hoje" className="py-16 sm:py-24">
-      <div className="gutter mx-auto max-w-page">
-        <header className="rev mb-10 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-          <h2 className="titulo text-titulo-2">Hoje no campus</h2>
-          <p className="max-w-[40ch] font-mono text-rotulo tracking-[0.04em] text-muted">
+      <div className="coluna">
+        <header className="mb-10 flex flex-col gap-5 sm:mb-14 md:flex-row md:items-end md:justify-between">
+          <h2 className="titulo text-titulo-xl">Hoje no campus</h2>
+          <p className="max-w-[40ch] text-corpo-s text-muted">
             Cardápio atualizado sozinho a partir do site da Prefeitura. Horários
             do Circular em dias úteis.
           </p>
         </header>
-        <div className="grid gap-5 min-[900px]:grid-cols-3">
+        <div className="grid gap-3 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,0.8fr)]">
           <Tiquete agora={agora} cardapio={cardapio} />
           <CardCircular agora={agora} viagens={viagens} />
           <ProximoEvento />
         </div>
-        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-          <li>
+        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-1">
+          <li className="py-2">
             <Botao variante="link" href={LINKS.intercampReserva}>
               Reservar o Intercamp
             </Botao>
           </li>
-          <li>
+          <li className="py-2">
             <Botao variante="link" href={LINKS.salas}>
               Horários e salas das aulas
             </Botao>
           </li>
-          <li>
+          <li className="py-2">
             <Botao variante="link" href={LINKS.gruposMaterias}>
               Grupos de WhatsApp das matérias
             </Botao>
           </li>
-          <li>
+          <li className="py-2">
             <Botao variante="link" to="/guia#mapa">
               Mapa do campus
             </Botao>

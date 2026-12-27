@@ -9,9 +9,10 @@ export default function Sumario({ itens }) {
   return (
     <nav
       aria-label="Nesta página"
-      className="sticky top-0 z-20 border-b border-line bg-bg"
+      data-sumario
+      className="sticky top-[var(--topo,0px)] z-20 border-b border-line bg-bg transition-[top] duration-[var(--dur-2)]"
     >
-      <div className="gutter mx-auto max-w-page overflow-x-auto py-2">
+      <div className="coluna overflow-x-auto py-2 [scrollbar-width:none]">
         <ul className="filtro !flex-nowrap !inline-flex">
           {itens.map((i) => {
             const on = i.id === ativa;

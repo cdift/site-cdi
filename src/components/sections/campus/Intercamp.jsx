@@ -21,23 +21,29 @@ export default function Intercamp() {
       }
     >
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
-        <ul className="flex flex-col divide-y divide-line border-y border-line">
+        <ul className="flex flex-col gap-2">
           {INTERCAMP_DICAS.map(([ic, t]) => (
-            <li key={ic} className="flex gap-4 py-4">
-              <Icon name={ic} className="mt-0.5 shrink-0 text-muted" />
+            <li
+              key={ic}
+              className="flex gap-4 rounded-[var(--raio-3)] bg-surface p-5"
+            >
+              <Icon name={ic} className="mt-0.5 shrink-0 text-accent" />
               <span>{t}</span>
             </li>
           ))}
         </ul>
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-2">
           {INTERCAMP_HORARIOS.map((h) => (
-            <div key={h.trajeto} className="card p-5">
-              <p className="mb-3 font-display font-semibold">{h.trajeto}</p>
+            <div
+              key={h.trajeto}
+              className="rounded-[var(--raio-3)] bg-surface p-5"
+            >
+              <p className="titulo mb-3 text-titulo-3">{h.trajeto}</p>
               <ul className="flex flex-wrap gap-2">
                 {h.saidas.split(' · ').map((s) => (
                   <li
                     key={s}
-                    className="rounded-md bg-bg px-2 py-1 font-mono text-corpo-s tabular-nums"
+                    className="rounded-md bg-bg px-2.5 py-1.5 font-mono text-corpo-s tabular-nums"
                   >
                     {s}
                   </li>

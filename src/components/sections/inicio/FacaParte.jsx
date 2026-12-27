@@ -11,33 +11,20 @@ export default function FacaParte() {
   return (
     <Secao
       id="faca-parte"
+      fundo="ciano"
       titulo="Sete áreas, uma delas é a sua"
       descricao="O CDI é feito por alunos. Veja o que cada área faz e escolha onde você mais combina."
     >
       <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-10">
-        <ol className="grid gap-x-10 sm:grid-cols-2">
-          {AREAS.map((a, i) => (
-            <li
-              key={a.area}
-              className="rev flex gap-4 border-t border-line py-5"
-              style={{ '--i': i }}
-            >
-              <span className="font-mono text-corpo-s text-accent">
-                {String(i + 1).padStart(2, '0')}
-              </span>
-              <div className="flex flex-col gap-1">
-                <h3 className="font-display text-corpo-lg font-semibold">
-                  {a.area}
-                </h3>
-                <p className="text-corpo-s text-muted">{a.texto}</p>
-              </div>
+        <ul className="grid content-start gap-2 sm:grid-cols-2">
+          {AREAS.map((a) => (
+            <li key={a.area} className="rounded-[var(--raio-3)] bg-surface p-5">
+              <h3 className="titulo text-titulo-3">{a.area}</h3>
+              <p className="mt-1 text-corpo-s text-muted">{a.texto}</p>
             </li>
           ))}
-        </ol>
-        <aside
-          className="rev-mola relative mt-[60px] flex flex-col items-start gap-4 self-start rounded-[var(--raio-3)] bg-dark p-7 pt-[104px] text-on-dark lg:sticky lg:top-24 lg:mt-[70px]"
-          style={{ '--i': 2 }}
-        >
+        </ul>
+        <aside className="relative mt-[60px] flex flex-col items-start gap-4 self-start rounded-[var(--raio-3)] bg-dark p-7 pt-[104px] text-on-dark lg:sticky lg:top-24 lg:mt-[70px]">
           <Pinguim
             pose="joinha"
             alt="Pinguim do CDI fazendo joinha"

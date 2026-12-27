@@ -26,11 +26,15 @@ export default function Professores() {
 
   return (
     <>
-      <CabecalhoPagina titulo="Quem dá aula e orienta na FT" texto={INTRO_PROF}>
+      <CabecalhoPagina
+        tom="azul"
+        titulo="Quem dá aula e orienta na FT"
+        texto={INTRO_PROF}
+      >
         <div className="flex flex-col gap-3">
           <label
             htmlFor="busca-professor"
-            className="campo flex h-12 items-center gap-3"
+            className="campo flex h-14 items-center gap-3"
           >
             <Icon name="search" className="text-muted" />
             <input
@@ -40,7 +44,7 @@ export default function Professores() {
               value={busca}
               onChange={(e) => setBusca(e.target.value)}
               placeholder="Nome ou tema de pesquisa"
-              className="min-w-0 flex-1 bg-transparent text-corpo outline-none placeholder:text-muted"
+              className="h-full min-w-0 flex-1 bg-transparent text-corpo outline-none placeholder:text-muted"
             />
             <kbd className="hidden rounded border border-line px-1.5 font-mono text-rotulo text-muted sm:block">
               /

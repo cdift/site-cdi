@@ -24,28 +24,30 @@ export default function Duvidas() {
     ),
   }));
   return (
-    <section id="duvidas" className="bg-bg-2 py-16 sm:py-24">
-      <div className="gutter mx-auto grid max-w-page gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start lg:gap-16">
-        <header className="rev flex flex-col items-start gap-3.5">
-          <Pinguim
-            pose="duvida"
-            largura={150}
-            alt="Pinguim do CDI com uma dúvida"
-            className="-mb-1"
-          />
-          <h2 className="titulo max-w-[16ch] text-titulo-2">
-            As perguntas que mais chegam no corredor
-          </h2>
-          <p className="max-w-[36ch] text-muted">
-            O guia completo tem mapa do campus, grupos de WhatsApp, horas de
-            extensão e oportunidades.
-          </p>
-          <Botao variante="secundario" to="/guia">
-            Abrir o guia completo
-          </Botao>
-        </header>
-        <div className="rev" style={{ '--i': 1 }}>
-          <Acordeao id="duvidas" itens={itens} inicial={0} />
+    <section id="duvidas" className="px-2 py-2 sm:px-4">
+      <div className="mx-auto max-w-[1400px] rounded-[var(--raio-4)] bg-bg-2 py-12 sm:py-16 lg:py-20">
+        <div className="miolo grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start lg:gap-16">
+          <header className="flex flex-col items-start gap-4">
+            <h2 className="titulo max-w-[14ch] text-titulo-xl">
+              As perguntas que mais chegam no corredor
+            </h2>
+            <p className="max-w-[36ch] text-muted">
+              O guia completo tem mapa do campus, grupos de WhatsApp, horas de
+              extensão e oportunidades.
+            </p>
+            <Botao variante="secundario" to="/guia">
+              Abrir o guia completo
+            </Botao>
+            <Pinguim
+              pose="duvida"
+              largura={170}
+              alt="Pinguim do CDI com uma dúvida"
+              className="mt-6 max-lg:!hidden"
+            />
+          </header>
+          <div>
+            <Acordeao id="duvidas" itens={itens} inicial={0} />
+          </div>
         </div>
       </div>
     </section>
