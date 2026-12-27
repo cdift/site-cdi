@@ -86,7 +86,7 @@
     display: inline-flex;
     align-items: center;
     gap: 2px;
-    color: var(--accent);
+    color: var(--accent-hover); /* #1f55c4: passa AA também sobre papel e faixa */
     font-family: var(--font-display);
     font-weight: 700;
     font-size: var(--text-corpo-s);

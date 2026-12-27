@@ -16,7 +16,7 @@ function LinhaEvento({ evento: ev, indice }) {
         className="aspect-[16/10] w-full rounded-[var(--raio-2)] bg-avatar object-cover"
       />
       <div className="flex flex-col items-start gap-4">
-        <dl className="flex flex-wrap gap-x-6 gap-y-1 font-mono text-corpo-s text-accent">
+        <dl className="flex flex-wrap gap-x-6 gap-y-1 font-mono text-corpo-s text-accent-hover">
           <div>
             <dt className="sr-only">Data</dt>
             <dd>{ev.data}</dd>

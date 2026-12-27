@@ -41,7 +41,7 @@ export default function Duvidas() {
             pose="duvida"
             largura={170}
             alt="Pinguim do CDI com uma dúvida"
-            className="mt-6 hidden lg:block"
+            className="mt-6 max-lg:!hidden"
           />
         </header>
         <div>

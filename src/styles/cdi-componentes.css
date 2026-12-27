@@ -318,4 +318,14 @@
     color: var(--muted);
     font-size: var(--text-corpo-s);
   }
+
+  /* ── Área de toque ────────────────────────────────────────────────
+     No celular, links de texto e botões pequenos têm pelo menos 44px de
+     altura (WCAG 2.5.5), sem mudar o tamanho da letra. */
+  @media (pointer: coarse), (max-width: 767px) {
+    .link-seta {
+      min-height: 44px;
+      align-items: center;
+    }
+  }
 }

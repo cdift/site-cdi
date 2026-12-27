@@ -28,7 +28,7 @@ function CopiarEmail() {
       id="copiar-email"
       type="button"
       onClick={copiar}
-      className="inline-flex items-center gap-1.5 rounded-full border border-white/25 px-3 py-1 font-mono text-rotulo text-on-dark transition-colors hover:border-white/60"
+      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/25 px-4 py-1 font-mono text-rotulo text-on-dark transition-colors hover:border-white/60"
     >
       <Icon
         name={copiado ? 'check' : 'content_copy'}
@@ -77,7 +77,7 @@ export default function Footer() {
             <div className="flex flex-wrap items-center gap-3">
               <a
                 href={`mailto:${LINKS.email}`}
-                className="font-mono text-corpo-s text-white underline-offset-4 hover:underline"
+                className="inline-block py-2 font-mono text-corpo-s text-white underline-offset-4 hover:underline"
               >
                 {LINKS.email}
               </a>
@@ -105,7 +105,7 @@ export default function Footer() {
                 <li key={i.to}>
                   <Link
                     to={i.to}
-                    className="inline-block py-1 text-on-dark/85 hover:text-white hover:underline underline-offset-4"
+                    className="inline-block py-2 text-on-dark/85 hover:text-white hover:underline underline-offset-4"
                   >
                     {i.label}
                   </Link>
@@ -123,7 +123,7 @@ export default function Footer() {
                     href={href}
                     target="_blank"
                     rel="noopener"
-                    className="group flex items-center gap-3"
+                    className="group flex min-h-11 items-center gap-3"
                   >
                     <img src={icone} alt="" className="size-5" />
                     <span className="flex flex-col leading-tight">

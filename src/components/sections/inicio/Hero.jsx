@@ -28,7 +28,7 @@ export default function Hero() {
 
       <Pinguim
         pose="notebook"
-        className="rev-pop absolute top-6 right-4 w-[104px] lg:hidden"
+        className="rev-pop absolute top-6 right-4 w-[104px] lg:!hidden"
         style={{ '--i': 2 }}
         loading="eager"
         decorativo
@@ -79,7 +79,7 @@ export default function Hero() {
             </Botao>
             <Link
               to="/campus"
-              className="font-display font-semibold text-white underline decoration-white/40 underline-offset-[6px] transition-colors duration-[var(--dur-1)] hover:decoration-white"
+              className="inline-block py-3 font-display font-semibold text-white underline decoration-white/40 underline-offset-[6px] transition-colors duration-[var(--dur-1)] hover:decoration-white"
             >
               Vida no campus
             </Link>

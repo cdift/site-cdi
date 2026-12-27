@@ -24,7 +24,7 @@ export default function Campus() {
         <Pinguim
           pose="correndo"
           decorativo
-          className="rev-pop ml-auto hidden w-[190px] lg:block"
+          className="rev-pop ml-auto w-[190px] max-lg:!hidden"
         />
       </CabecalhoPagina>
       <Sumario itens={SUMARIO} />

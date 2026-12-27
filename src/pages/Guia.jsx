@@ -28,7 +28,7 @@ export default function Guia() {
         <Pinguim
           pose="lendo"
           decorativo
-          className="rev-pop ml-auto hidden w-full max-w-[230px] lg:block"
+          className="rev-pop ml-auto w-full max-w-[230px] max-lg:!hidden"
         />
       </CabecalhoPagina>
       <Sumario itens={SUMARIO} />
