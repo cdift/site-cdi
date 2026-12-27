@@ -45,7 +45,7 @@ export default function Footer() {
     ['LinkedIn', 'CDI-FT Unicamp', LINKS.linkedin, IMAGENS.redes.linkedin],
   ];
   return (
-    <footer id="contato" className="px-2 pb-2 sm:px-4 sm:pb-4">
+    <footer id="contato" className="px-2 pb-2 sm:px-4 sm:pb-4 md:pt-20">
       <div className="relative mx-auto max-w-[1400px] rounded-[var(--raio-4)] bg-dark text-on-dark">
         {/* Marca d'água da logo, como no hero da home. */}
         <div
@@ -65,7 +65,7 @@ export default function Footer() {
           animar={false}
           className="pointer-events-none absolute right-[8%] bottom-full w-[104px] max-md:!hidden"
         />
-        <div className="relative mx-auto max-w-page px-5 pt-14 pb-8 sm:px-10 md:pt-20 lg:px-14">
+        <div className="miolo relative pt-14 pb-8 md:pt-20">
           <div className="grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1fr)]">
             <div className="flex flex-col gap-5">
               <h2 className="titulo max-w-[16ch] text-titulo-xl text-white">
@@ -106,7 +106,7 @@ export default function Footer() {
                   <li key={i.to}>
                     <Link
                       to={i.to}
-                      className="inline-block py-2 text-on-dark/85 hover:text-white hover:underline underline-offset-4"
+                      className="inline-block py-2.5 text-on-dark/85 hover:text-white hover:underline underline-offset-4"
                     >
                       {i.label}
                     </Link>

@@ -21,7 +21,7 @@ export default function CabecalhoPagina({
         className={`mx-auto max-w-[1400px] overflow-hidden rounded-[var(--raio-4)] ${TONS[tom]}`}
       >
         <div
-          className={`mx-auto grid max-w-page gap-x-12 gap-y-8 px-5 pt-12 sm:px-10 sm:pt-16 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:px-14 ${base ? 'items-end pb-0' : 'items-end pb-12 sm:pb-16'}`}
+          className={`miolo grid items-end gap-x-12 gap-y-8 pt-12 sm:pt-16 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] ${base ? 'pb-0' : 'pb-12 sm:pb-16'}`}
         >
           <div
             className={`flex max-w-[780px] flex-col gap-5 ${base ? 'pb-12 sm:pb-16' : ''}`}

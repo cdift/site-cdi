@@ -13,7 +13,7 @@ export default function GruposWhatsapp() {
             key={w.botao}
             className={`flex flex-col gap-5 rounded-[var(--raio-3)] p-7 sm:p-10 ${estilos[k]}`}
           >
-            <h3 className="titulo text-titulo-xl">
+            <h3 className="titulo text-titulo-1">
               {w.titulo[0]} {w.titulo[1]}
             </h3>
             <p className={`max-w-[44ch] ${k === 0 ? 'text-on-dark/80' : ''}`}>

@@ -9,11 +9,11 @@ import { LINKS } from '../../../data/links.js';
    cada evento tem o seu texto e a sua arte. */
 function LinhaEvento({ evento: ev, indice }) {
   return (
-    <li className="rev mb-2 grid gap-6 rounded-[var(--raio-3)] bg-surface p-4 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-10 md:p-5">
+    <li className="mb-2 grid gap-6 rounded-[var(--raio-3)] bg-surface p-4 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:gap-10 md:p-5">
       <img
         src={ev.imagem}
         alt={`Arte de ${ev.nome}`}
-        className="aspect-[16/10] w-full rounded-[var(--raio-2)] bg-avatar object-cover"
+        className="foto aspect-[16/10] w-full rounded-[0.75rem] bg-avatar object-cover"
       />
       <div className="flex flex-col items-start gap-4 p-2 md:py-6 md:pr-6">
         <dl className="flex flex-wrap gap-x-6 gap-y-1 font-mono text-corpo-s text-accent-hover">
@@ -42,7 +42,7 @@ export default function ProximosEventos() {
   return (
     <Secao id="proximos" titulo="Próximos eventos">
       {proximos.length === 0 ? (
-        <div className="rev flex flex-col items-start gap-6 rounded-[var(--raio-4)] bg-sky-soft p-8 sm:flex-row sm:items-center sm:gap-10 sm:p-12">
+        <div className="flex flex-col items-start gap-6 rounded-[var(--raio-4)] bg-sky-soft p-8 sm:flex-row sm:items-center sm:gap-10 sm:p-12">
           <Pinguim
             pose="dormindo"
             largura={220}

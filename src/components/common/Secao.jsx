@@ -24,7 +24,9 @@ export default function Secao({
   const painel = PAINEIS[fundo];
   const miolo = (
     <div
-      className={`mx-auto max-w-page ${painel ? 'px-5 py-12 sm:px-10 sm:py-16 lg:px-14 lg:py-20' : 'gutter py-14 sm:py-20'}`}
+      className={
+        painel ? 'miolo py-12 sm:py-16 lg:py-20' : 'coluna py-14 sm:py-20'
+      }
     >
       {titulo && (
         <header className="mb-9 flex flex-col gap-5 sm:mb-12 md:flex-row md:items-end md:justify-between md:gap-12">

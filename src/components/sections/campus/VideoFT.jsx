@@ -8,7 +8,7 @@ export default function VideoFT() {
   return (
     <Secao
       id="video"
-      fundo="escuro"
+      fundo="branco"
       titulo="Um passeio pela FT antes de chegar"
     >
       <a

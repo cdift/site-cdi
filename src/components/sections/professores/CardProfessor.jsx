@@ -43,10 +43,10 @@ export default function CardProfessor({ professor: x, busca }) {
         src={x.foto}
         alt={`Foto de ${x.nome}`}
         loading="lazy"
-        className="aspect-[4/5] w-full rounded-[var(--raio-1)] bg-avatar object-cover object-top"
+        className="foto aspect-[4/5] w-full rounded-[0.75rem] bg-avatar object-cover object-top"
       />
       <div className="flex min-w-0 flex-col gap-2">
-        <h2 className="titulo text-titulo-2 leading-[1.1]">
+        <h2 className="titulo text-titulo-3 sm:text-[1.4rem]">
           <Marca texto={x.nome} termo={busca} />
         </h2>
         <p className="text-corpo-s text-muted">

@@ -13,7 +13,7 @@ export default function EventosRealizados() {
   return (
     <Secao
       id="realizados"
-      fundo="escuro"
+      fundo="branco"
       titulo="Fotos dos eventos"
       acao={
         <Abas

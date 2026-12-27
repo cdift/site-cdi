@@ -10,7 +10,7 @@ export default function ListaProfessores({ busca }) {
     normaliza(x.nome + ' ' + (x.area || '')).includes(normaliza(busca))
   );
   return (
-    <section className="gutter mx-auto max-w-page py-10 sm:py-14">
+    <section className="coluna py-10 sm:py-14">
       <p className="mb-6 font-mono text-legenda text-muted" aria-live="polite">
         {lista.length} {lista.length === 1 ? 'professor' : 'professores'}
         {busca && ` para “${busca}”`}

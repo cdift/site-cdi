@@ -8,22 +8,18 @@ export default function Oportunidades() {
   return (
     <Secao
       id="oportunidades"
-      fundo="escuro"
+      fundo="azul"
       titulo="Intercâmbio e iniciação científica"
     >
       <div className="grid gap-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_220px]">
         {OPORTUNIDADES.map((o) => (
           <div
             key={o.titulo}
-            className="flex flex-col gap-4 rounded-[var(--raio-3)] bg-dark-2 p-6 sm:p-8"
+            className="flex flex-col gap-4 rounded-[var(--raio-3)] bg-surface p-6 sm:p-8"
           >
-            <h3 className="titulo text-titulo-2 text-white">{o.titulo}</h3>
-            <p className="text-on-dark/80">{o.texto}</p>
-            <Botao
-              variante="link"
-              href={o.link}
-              className="self-start !text-white"
-            >
+            <h3 className="titulo text-titulo-2">{o.titulo}</h3>
+            <p className="text-muted">{o.texto}</p>
+            <Botao variante="link" href={o.link} className="mt-auto self-start">
               {o.rotulo}
             </Botao>
           </div>
@@ -32,7 +28,7 @@ export default function Oportunidades() {
           src={IMAGENS.globo}
           alt=""
           loading="lazy"
-          className="mx-auto hidden w-full max-w-[220px] opacity-90 lg:block"
+          className="mx-auto hidden w-full max-w-[180px] self-center mix-blend-multiply lg:block"
         />
       </div>
     </Secao>
